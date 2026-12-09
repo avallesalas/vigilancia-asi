@@ -2,6 +2,26 @@
   "_comment": "Notas de versión para changelog.html: qué ha cambiado en el mapa, contado para quien lo usa. Lenguaje llano, sin ids ni jerga de datos. El registro técnico completo (fuentes, verificaciones, descartes) sigue en CHANGELOG.md. 'nodes' son ids reales de data.json. Del más reciente al más antiguo.",
   "releases": [
     {
+      "date": "2026-12-09",
+      "title": "Un informe sobre cómo podría salir mal la IA",
+      "summary": "Entra en el mapa la revisión sistemática que ordena en ocho familias los escenarios de catástrofe existencial por IA.",
+      "sections": [
+        {
+          "kind": "new",
+          "items": [
+            {
+              "text": "La revisión sistemática de escenarios de riesgo existencial por IA (2026): analiza 3.184 documentos, identifica 95 escenarios y los agrupa en ocho familias. La lidera el Existential Risk Observatory, con el Future of Life Institute como colaborador, y enlaza con ambos.",
+              "nodes": [
+                "xrisk-scenarios-review-2026",
+                "ero",
+                "fli"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-11-23",
       "title": "La Llamada de París y la cumbre de la ONU en Bridgetown",
       "summary": "Entra en el mapa la Llamada de París sobre la seguridad de la IA, firmada por Anthropic, OpenAI y Mistral AI, y Noticias recoge la cumbre especial sobre seguridad de la IA que la ONU y Barbados celebraron el 23 de noviembre.",

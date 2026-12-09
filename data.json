@@ -3,7 +3,7 @@
     "title": "Quién vigila a la superinteligencia",
     "subtitle": "mapa navegable — busca, arrastra los nodos, pasa el ratón para resaltar conexiones, clic para ver el detalle",
     "footer": "Mapa no exhaustivo. Cada ficha indica si el dato está verificado con fuente primaria o no; los vínculos de financiación reflejan el papel histórico de estos fondos en el ecosistema, no necesariamente una subvención vigente.",
-    "last_updated": "2026-11-22"
+    "last_updated": "2026-12-09"
   },
   "panels": [
     {
@@ -1370,6 +1370,19 @@
       "confidence": "verified",
       "source": "https://research.meta.ai/static/meta-superintelligence-scaling-framework",
       "last_checked": "2026-11-22"
+    },
+    {
+      "id": "xrisk-scenarios-review-2026",
+      "name": "Existential Risk Scenarios from AI: A Systematic Review (2026)",
+      "type": "document",
+      "country": "Países Bajos",
+      "founded": "2026",
+      "founded_precision": "year",
+      "desc": "Revisión sistemática de escenarios de catástrofe existencial por IA, liderada por el Existential Risk Observatory con el MIT AI Risk Initiative y el Future of Life Institute. Criba 3.184 documentos, identifica 95 escenarios y los agrupa en ocho familias: tres de toma de control por IA que busca poder (unilateral, dispersa y coordinada), una de cesión incremental de autoridad a IA que no la busca, dos de concentración de poder en un grupo reducido de humanos (totalitarismo afianzado y estratificación económica) y dos de ampliación de la capacidad destructiva humana (invención catastrófica y guerra automatizada). Concluye que la literatura se ha concentrado en la toma de control unilateral y la cesión incremental.",
+      "url": "https://aixrisks.com",
+      "confidence": "verified",
+      "source": "https://existentialriskobservatory.org/papers_and_reports/Existential_Risk_Scenarios_from_AI_A_Systematic_Review.pdf",
+      "last_checked": "2026-12-09"
     }
   ],
   "edges": [
@@ -2893,6 +2906,24 @@
       "desc": "El texto de la Paris Call cita los compromisos de seguridad de la Cumbre de Seúl, junto al proceso de Hiroshima, la reunión del G7 en Évian, la sesión del Consejo de Seguridad de la ONU del 23 de septiembre y el llamamiento para el control de los modelos de frontera, entre los esfuerzos que han sentado las bases de la cooperación.",
       "confidence": "verified",
       "source_ref": "https://www.elysee.fr/en/emmanuel-macron/2026/11/09/paris-call-for-ai-safety-and-security"
+    },
+    {
+      "source": "ero",
+      "target": "xrisk-scenarios-review-2026",
+      "type": "authorship",
+      "label": "lidera la revisión",
+      "desc": "El Existential Risk Observatory lidera la revisión, según la página del MIT AI Risk Initiative; el PDF afilia a ERO al primer autor (Hugo Save) y al autor de contacto (Otto Barten).",
+      "confidence": "verified",
+      "source_ref": "https://existentialriskobservatory.org/papers_and_reports/Existential_Risk_Scenarios_from_AI_A_Systematic_Review.pdf"
+    },
+    {
+      "source": "fli",
+      "target": "xrisk-scenarios-review-2026",
+      "type": "network",
+      "label": "colabora",
+      "desc": "El Future of Life Institute colabora en la revisión, según la página del MIT AI Risk Initiative; el PDF afilia a Risto Uuk a FLI.",
+      "confidence": "verified",
+      "source_ref": "https://existentialriskobservatory.org/papers_and_reports/Existential_Risk_Scenarios_from_AI_A_Systematic_Review.pdf"
     }
   ]
 }

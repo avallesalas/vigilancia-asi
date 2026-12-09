@@ -2,6 +2,25 @@
 
 Formato: fecha, qué cambió, qué se verificó en esa sesión.
 
+## 2026-12-09 (nodo nuevo: Existential Risk Scenarios from AI: A Systematic Review)
+
+Aprobado por el usuario desde `research/candidatos.md`.
+
+- **Nodo `xrisk-scenarios-review-2026`** (`document`, `verified`). Fuentes: la
+  página airisk.mit.edu/existential-risks y el PDF de 40 páginas, leídos el
+  2026-12-09. El resumen del PDF confirma 3.184 documentos, 95 escenarios y 8
+  familias y la conclusión sobre qué familias están más y menos exploradas. No
+  se usa la cifra "58 documentos" (sólo aparece en la web). `country`:
+  "Países Bajos", no "EE. UU.": la revisión la lidera el Existential Risk
+  Observatory y el MIT sólo colabora.
+- **2 aristas** (`verified`): `ero -> xrisk-scenarios-review-2026`
+  (`authorship`, "lidera la revisión") y `fli -> xrisk-scenarios-review-2026`
+  (`network`, "colabora"). Sin arista del MIT AI Risk Initiative (no es nodo,
+  queda como candidato) ni de los autores de MIRI, SaferAI o Constellation
+  (afiliación individual).
+- Pendiente: la financiación (AI Safety Tactical Opportunities Fund) sólo
+  consta en la página del MIT; ver `research/candidatos.md`.
+
 ## 2026-11-23 (nodo nuevo: Paris Call for AI Safety and Security)
 
 Aprobado por el usuario desde `research/candidatos.md`.
