@@ -29,7 +29,7 @@
 .asi-content p.rel-stats{font-size:14px;color:var(--sec);margin:-32px 0 48px;}
 .rel{scroll-margin-top:32px;margin-bottom:64px;}
 .asi-content p.rel-date{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--sec);margin:0 0 8px;}
-.rel-latest{font-size:11px;font-weight:700;color:var(--text);background:var(--amarillo);border-radius:4px;padding:2px 8px;margin-left:8px;vertical-align:2px;letter-spacing:.08em;}
+.rel-latest{font-size:11px;font-weight:700;color:var(--azul-oscuro);background:var(--amarillo);border-radius:4px;padding:2px 8px;margin-left:8px;vertical-align:2px;letter-spacing:.08em;}
 .asi-content .rel h2{font-size:28px;line-height:1.15;}
 .asi-content p.rel-summary{font-size:16px;color:var(--text);}
 .asi-content h3.rel-kind{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin:32px 0 16px;display:flex;align-items:center;gap:8px;color:var(--sec);}

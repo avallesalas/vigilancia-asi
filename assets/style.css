@@ -92,7 +92,7 @@ p.sub{font-size:16px;font-weight:400;color:var(--muted);margin:0;}
 .badge[style*="--c"]::before{content:'';width:8px;height:8px;border-radius:9999px;background:var(--c);flex:none;}
 .cbadge{font-size:11px;padding:2px 8px;border-radius:4px;flex:none;border:none;}
 .cbadge.verified{background:var(--correcto);color:var(--blanco);}
-.cbadge.unverified{background:var(--amarillo);color:var(--text);}
+.cbadge.unverified{background:var(--amarillo);color:var(--azul-oscuro);}
 h2{margin:0 0 8px;font-size:20px;font-weight:700;line-height:1.2;}
 .popup-summary{margin:16px 0 0;padding-top:16px;border-top:1px solid var(--borde);color:var(--sec);font-size:14px;line-height:1.5;}
 .popup-meta{margin-top:16px;padding-top:16px;border-top:1px solid var(--borde);font-size:14px;line-height:1.5;}
