@@ -176,11 +176,22 @@ function buildForceGraph(container, nodesIn, edgesIn, focusId){
   // documentos, que en su mayoría son "Documento vivo"/"Manifiesto" sin país,
   // se reparten por orden de aparición en un espaciado uniforme.
   const docIds = nodes.filter(n=>n.type==='document').map(n=>n.id);
+  // Los documentos van en una cuadrícula de varias filas (en una sola fila, con
+  // ~20 documentos, los títulos se pisaban): al menos DOC_SPACING px entre
+  // columnas, y las filas que hagan falta, repartidas por la altura del panel.
+  const DOC_SPACING = 140;
+  const DOC_USABLE = width*0.88;
+  const docRows = Math.max(1, Math.ceil(docIds.length*DOC_SPACING/DOC_USABLE));
+  const docPerRow = Math.ceil(docIds.length/docRows);
+  function docSlot(d){
+    const i = docIds.indexOf(d.id);
+    return {row: Math.floor(i/docPerRow), col: i%docPerRow};
+  }
   function targetX(d){
     if(d.type==='document'){
-      const i = docIds.indexOf(d.id);
-      const frac = docIds.length>1 ? i/(docIds.length-1) : 0.5;
-      return width*(0.08 + frac*0.84);
+      const {col} = docSlot(d);
+      const step = docPerRow>1 ? DOC_USABLE/(docPerRow-1) : 0;
+      return width*0.06 + (docPerRow>1 ? col*step : DOC_USABLE/2);
     }
     if(d.type==='frontier-lab'){
       const b = regionBucket(d.country);
@@ -200,7 +211,15 @@ function buildForceGraph(container, nodesIn, edgesIn, focusId){
     other: {label:'Quién vigila (investigación, gobernanza, activismo…)', y0:height*0.66, y1:height-16},
   };
   function bandFor(d){ return BANDS[d.type] || BANDS.other; }
-  function targetY(d){ const b = bandFor(d); return (b.y0+b.y1)/2; }
+  function targetY(d){
+    const b = bandFor(d);
+    if(d.type==='document' && docRows>1){
+      const {row} = docSlot(d);
+      const top = b.y0+84, bottom = b.y1-56;
+      return top + row*((bottom-top)/(docRows-1));
+    }
+    return (b.y0+b.y1)/2;
+  }
   const bandsG = g.append('g').attr('class','fg-bands');
   Object.values(BANDS).forEach(b=>{
     bandsG.append('rect')
@@ -224,9 +243,13 @@ function buildForceGraph(container, nodesIn, edgesIn, focusId){
     // arrastrar por sus aristas hacia el clúster EE. UU./Reino Unido de la
     // banda de abajo, y toda la columna de arriba deriva a la izquierda en vez
     // de quedarse centrada sobre el reparto regional de las organizaciones.
-    .force('x', d3.forceX(targetX).strength(d=>(d.type==='document'||d.type==='frontier-lab') ? 0.35 : Math.max(0.02, 0.3/(1+degree[d.id]))))
-    .force('y', d3.forceY(targetY).strength(0.4))
+    .force('x', d3.forceX(targetX).strength(d=>d.type==='document' ? 0.9 : d.type==='frontier-lab' ? 0.35 : Math.max(0.02, 0.3/(1+degree[d.id]))))
+    .force('y', d3.forceY(targetY).strength(d=>d.type==='document' ? 0.9 : 0.4))
     .force('collide', d3.forceCollide(d=>d.type==='frontier-lab'?42:d.type==='document'?40:34).iterations(2));
+
+  // Los documentos se fijan en su casilla de la cuadrícula: los enlaces hacia
+  // los laboratorios, que son muchos, los arrastraban y volvían a apelotonarlos.
+  nodes.filter(n=>n.type==='document').forEach(d=>{ d.fx = targetX(d); d.fy = targetY(d); d.x = d.fx; d.y = d.fy; });
 
   const linkGroup = g.append('g').selectAll('g').data(links).join('g');
   const linkHit = linkGroup.append('line')
@@ -249,7 +272,7 @@ function buildForceGraph(container, nodesIn, edgesIn, focusId){
     .call(d3.drag()
       .on('start',(ev,d)=>{if(!ev.active) sim.alphaTarget(0.25).restart(); d.fx=d.x; d.fy=d.y;})
       .on('drag',(ev,d)=>{d.fx=ev.x; d.fy=ev.y;})
-      .on('end',(ev,d)=>{if(!ev.active) sim.alphaTarget(0); d.fx=null; d.fy=null;}));
+      .on('end',(ev,d)=>{if(!ev.active) sim.alphaTarget(0); if(d.type==='document'){ d.fx=targetX(d); d.fy=targetY(d); } else { d.fx=null; d.fy=null; }}));
 
   function octagonPoints(r){
     const pts=[];
@@ -289,11 +312,30 @@ function buildForceGraph(container, nodesIn, edgesIn, focusId){
     }
   });
 
+  // Etiqueta en hasta dos líneas (palabras enteras); la segunda se recorta con «…»
+  // si aún no cabe. El nombre completo queda como tooltip del nodo.
+  function wrapLabel(name, max){
+    const words = name.split(/\s+/);
+    let lines = [], cur = '';
+    words.forEach(w=>{
+      if(cur && (cur+' '+w).length>max){ lines.push(cur); cur = w; }
+      else cur = cur ? cur+' '+w : w;
+    });
+    lines.push(cur);
+    if(lines.length>2) lines = [lines[0], lines.slice(1).join(' ')];
+    return lines.map((l,i)=> l.length>max && (i===1 || lines.length===1) ? l.slice(0,max-1)+'…' : l);
+  }
+  nodeSel.append('title').text(d=>d.name);
   nodeSel.append('text')
-    .text(d=>d.name.length>18? d.name.slice(0,17)+'…' : d.name)
     .attr('text-anchor','middle')
-    .attr('y', d=>(d.type==='frontier-lab'?24:d.type==='document'?13:16)+13)
-    .attr('class','fg-node-label');
+    .attr('class','fg-node-label')
+    .each(function(d){
+      const y0 = (d.type==='frontier-lab'?24:d.type==='document'?13:16)+13;
+      const sel = d3.select(this);
+      wrapLabel(d.name, 20).forEach((line,i)=>{
+        sel.append('tspan').attr('x',0).attr('y', y0 + i*13).text(line);
+      });
+    });
 
   nodeSel.on('click',(ev,d)=>{ev.stopPropagation();selectNode(d,ev);})
     .on('mouseenter',(ev,d)=>highlight(d))

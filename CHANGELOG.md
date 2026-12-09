@@ -2,6 +2,21 @@
 
 Formato: fecha, qué cambió, qué se verificó en esa sesión.
 
+## 2026-12-09 (mapa: documentos en cuadrícula y títulos en dos líneas)
+
+Pedido por el usuario: los títulos de los documentos se solapaban.
+
+- `site/app.js`: los documentos se fijan en una cuadrícula de varias filas (mínimo
+  140 unidades entre columnas; con 17 documentos salen 2 filas de 9 y 8) en lugar de
+  una sola fila por orden de aparición. Antes los enlaces hacia los laboratorios los
+  arrastraban y los apelotonaban, por eso se fijan (`fx`/`fy`) y recuperan su casilla
+  si se arrastran.
+- Las etiquetas de todos los nodos pasan a hasta dos líneas (palabras enteras, 20
+  caracteres por línea) en vez de cortarse a 18 con «…»; el nombre completo sale
+  como tooltip.
+- Sin tocar `data.json`. Quedan solapes puntuales en las bandas de laboratorios y de
+  quién vigila (p. ej. «Meta Superintelligence…» y «Google DeepMind»).
+
 ## 2026-12-09 (rediseño visual: identidad GEDOS)
 
 Cambio de aspecto pedido por el usuario en todo el sitio; no toca datos.
