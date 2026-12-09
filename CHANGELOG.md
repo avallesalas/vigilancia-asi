@@ -2,6 +2,26 @@
 
 Formato: fecha, qué cambió, qué se verificó en esa sesión.
 
+## 2026-12-09 (nodo nuevo: Microsoft AI)
+
+Aprobado por el usuario desde `research/candidatos.md`, incluido el tipo `frontier-lab`.
+
+- **Nodo `microsoft-ai`** (`frontier-lab`, `verified`). Fuente: memorando de
+  Satya Nadella del 19-mar-2024 en el blog oficial de Microsoft, leído el
+  2026-12-09 (creación de la organización, Suleyman como EVP y CEO). Como en
+  `meta-msl`, el nodo es la división de IA y no la empresa. La frase sobre el
+  modelo de frontera sin publicar se apoya en Axios (17-nov-2026, entrevista a
+  Suleyman), no en la fuente del nodo; el tipo descansa en esa declaración y
+  Microsoft AI aún no ha publicado un modelo de frontera propio.
+- **3 aristas** (`verified`, `network`): `seoul-frontier-ai-commitments`,
+  `frontier-model-forum` ("miembro", no "fundador": sólo se comprobó la
+  lista actual de miembros) y `paris-call-ai-safety-2026`, con la lista oficial
+  de cada una leída el mismo día. En las tres la fuente nombra a "Microsoft", la
+  matriz, y la `desc` lo dice. Sin arista con G42 (la inversión de 1.500 M$ no se
+  volvió a comprobar).
+- La noticia de Microsoft del 8-dic en `news.json` enlaza ya con el nodo y suma el
+  texto de Suleyman del mismo día en microsoft.ai.
+
 ## 2026-12-09 (Noticias: barrido de las últimas dos semanas)
 
 - **`news.json`**: periodo nuevo `2026-dic` con 4 noticias `verified`, cada una

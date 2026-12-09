@@ -1383,6 +1383,22 @@
       "confidence": "verified",
       "source": "https://existentialriskobservatory.org/papers_and_reports/Existential_Risk_Scenarios_from_AI_A_Systematic_Review.pdf",
       "last_checked": "2026-12-09"
+    },
+    {
+      "id": "microsoft-ai",
+      "name": "Microsoft AI",
+      "type": "frontier-lab",
+      "country": "EE. UU.",
+      "founded": "2024-03",
+      "founded_precision": "month",
+      "leadership": [
+        "Mustafa Suleyman (EVP y CEO de Microsoft AI)"
+      ],
+      "desc": "Organización de IA de Microsoft, creada en marzo de 2024 con la llegada de Mustafa Suleyman, cofundador de DeepMind e Inflection, y de Karén Simonyan, para impulsar Copilot y otros productos de IA de consumo. Desarrolla los modelos MAI (voz, imagen, código y razonamiento) y, según su CEO, trabaja en un modelo de lenguaje general de frontera que aún no ha publicado.",
+      "url": "https://microsoft.ai",
+      "confidence": "verified",
+      "source": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/",
+      "last_checked": "2026-12-09"
     }
   ],
   "edges": [
@@ -2924,6 +2940,33 @@
       "desc": "El Future of Life Institute colabora en la revisión, según la página del MIT AI Risk Initiative; el PDF afilia a Risto Uuk a FLI.",
       "confidence": "verified",
       "source_ref": "https://existentialriskobservatory.org/papers_and_reports/Existential_Risk_Scenarios_from_AI_A_Systematic_Review.pdf"
+    },
+    {
+      "source": "seoul-frontier-ai-commitments",
+      "target": "microsoft-ai",
+      "type": "network",
+      "label": "cofirmante (Seúl, 2024)",
+      "desc": "Microsoft, matriz de Microsoft AI, figura entre las organizaciones que firmaron los Frontier AI Safety Commitments en la Cumbre de IA de Seúl, mayo de 2024.",
+      "confidence": "verified",
+      "source_ref": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024"
+    },
+    {
+      "source": "frontier-model-forum",
+      "target": "microsoft-ai",
+      "type": "network",
+      "label": "miembro",
+      "desc": "Microsoft, matriz de Microsoft AI, figura entre los miembros actuales del Frontier Model Forum, junto con Amazon, Anthropic, Google, Meta y OpenAI.",
+      "confidence": "verified",
+      "source_ref": "https://www.frontiermodelforum.org/membership/"
+    },
+    {
+      "source": "paris-call-ai-safety-2026",
+      "target": "microsoft-ai",
+      "type": "network",
+      "label": "cofirmante (París, 2026)",
+      "desc": "Microsoft, matriz de Microsoft AI, figura entre las empresas firmantes de la Paris Call for AI Safety and Security (9 de noviembre de 2026), que compromete a los desarrolladores a instalar mecanismos para detener sus modelos y a facilitar su evaluación independiente.",
+      "confidence": "verified",
+      "source_ref": "https://www.elysee.fr/en/emmanuel-macron/2026/11/09/paris-call-for-ai-safety-and-security"
     }
   ]
 }
