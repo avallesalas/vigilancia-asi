@@ -52,7 +52,7 @@
               "nodes": []
             },
             {
-              "text": "En el mapa, los documentos se reparten en filas y sus títulos largos ocupan dos líneas, así no se pisan.",
+              "text": "En el mapa, los documentos se reparten en filas y los títulos largos ocupan dos líneas. Laboratorios y organizaciones también se separan para que sus nombres no se pisen.",
               "nodes": []
             },
             {

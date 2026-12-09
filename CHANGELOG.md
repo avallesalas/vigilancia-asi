@@ -14,8 +14,12 @@ Pedido por el usuario: los títulos de los documentos se solapaban.
 - Las etiquetas de todos los nodos pasan a hasta dos líneas (palabras enteras, 20
   caracteres por línea) en vez de cortarse a 18 con «…»; el nombre completo sale
   como tooltip.
-- Sin tocar `data.json`. Quedan solapes puntuales en las bandas de laboratorios y de
-  quién vigila (p. ej. «Meta Superintelligence…» y «Google DeepMind»).
+- Laboratorios y organizaciones: colisión por rectángulos (cada nodo ocupa el ancho
+  de su etiqueta; `rectCollide` en `site/app.js`) y la banda de abajo gana algo de
+  altura (documentos 0–26 %, laboratorios 28–60 %, quién vigila 62–100 %). Los
+  títulos ya no se pisan; quedan roces menores entre etiquetas vecinas de
+  laboratorios (p. ej. «OpenAI» y «Google DeepMind»).
+- Sin tocar `data.json`.
 
 ## 2026-12-09 (rediseño visual: identidad GEDOS)
 

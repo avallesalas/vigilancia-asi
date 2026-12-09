@@ -206,9 +206,9 @@ function buildForceGraph(container, nodesIn, edgesIn, focusId){
   // de su capa, así que además de la fuerza se aplica un clamp duro en cada
   // tick (ver más abajo).
   const BANDS = {
-    document: {label:'Documentos', y0:16, y1:height*0.28},
-    'frontier-lab': {label:'Laboratorios de frontera (objeto de vigilancia)', y0:height*0.30, y1:height*0.64},
-    other: {label:'Quién vigila (investigación, gobernanza, activismo…)', y0:height*0.66, y1:height-16},
+    document: {label:'Documentos', y0:16, y1:height*0.26},
+    'frontier-lab': {label:'Laboratorios de frontera (objeto de vigilancia)', y0:height*0.28, y1:height*0.60},
+    other: {label:'Quién vigila (investigación, gobernanza, activismo…)', y0:height*0.62, y1:height-16},
   };
   function bandFor(d){ return BANDS[d.type] || BANDS.other; }
   function targetY(d){
@@ -235,6 +235,37 @@ function buildForceGraph(container, nodesIn, edgesIn, focusId){
       .text(b.label);
   });
 
+  // Colisión por rectángulos: cada nodo ocupa el ancho de su etiqueta y la altura
+  // de nodo + etiqueta, para que los títulos no se pisen (un círculo no basta:
+  // las etiquetas son mucho más anchas que el nodo). Los documentos están fijos.
+  nodes.forEach(d=>{
+    const lines = wrapLabel(d.name, 20);
+    const r = d.type==='frontier-lab'?24:16;
+    d.boxW = Math.max(2*r+8, Math.max(...lines.map(l=>l.length))*6.6+10);
+    d.boxH = 2*r + 8 + 13*lines.length;
+  });
+  function rectCollide(){
+    let ns = [];
+    function force(){
+      for(let it=0; it<3; it++){
+        for(let i=0;i<ns.length;i++){
+          const a = ns[i]; if(a.type==='document') continue;
+          for(let j=i+1;j<ns.length;j++){
+            const b = ns[j]; if(b.type==='document') continue;
+            const dx = b.x-a.x, dy = b.y-a.y;
+            const ox = (a.boxW+b.boxW)/2 - Math.abs(dx), oy = (a.boxH+b.boxH)/2 - Math.abs(dy);
+            if(ox>0 && oy>0){
+              if(ox<oy){ const s = (dx>=0?1:-1)*ox*0.35; a.x-=s; b.x+=s; }
+              else { const s = (dy>=0?1:-1)*oy*0.35; a.y-=s; b.y+=s; }
+            }
+          }
+        }
+      }
+    }
+    force.initialize = n => { ns = n; };
+    return force;
+  }
+
   const sim = d3.forceSimulation(nodes)
     .force('link', d3.forceLink(links).id(d=>d.id).distance(150).strength(0.4))
     .force('charge', d3.forceManyBody().strength(-480))
@@ -245,7 +276,8 @@ function buildForceGraph(container, nodesIn, edgesIn, focusId){
     // de quedarse centrada sobre el reparto regional de las organizaciones.
     .force('x', d3.forceX(targetX).strength(d=>d.type==='document' ? 0.9 : d.type==='frontier-lab' ? 0.35 : Math.max(0.02, 0.3/(1+degree[d.id]))))
     .force('y', d3.forceY(targetY).strength(d=>d.type==='document' ? 0.9 : 0.4))
-    .force('collide', d3.forceCollide(d=>d.type==='frontier-lab'?42:d.type==='document'?40:34).iterations(2));
+    .force('collide', d3.forceCollide(d=>d.type==='frontier-lab'?30:d.type==='document'?40:20).iterations(2))
+    .force('labels', rectCollide());
 
   // Los documentos se fijan en su casilla de la cuadrícula: los enlaces hacia
   // los laboratorios, que son muchos, los arrastraban y volvían a apelotonarlos.
