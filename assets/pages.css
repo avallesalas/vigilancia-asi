@@ -3,40 +3,40 @@
 
 .page-nav{margin:0 0 32px;display:flex;gap:24px;flex-wrap:wrap;}
 .page-nav a{font-size:14px;font-weight:700;}
-.page-status{color:var(--azul-verdoso);font-size:14px;}
+.page-status{color:var(--sec);font-size:14px;}
 
 /* ---- índice: subniveles ---- */
 .asi-toc ol ol{margin:0 0 8px;gap:0;}
 .asi-toc ol ol li{border-left:none;}
 .asi-toc ol ol a{padding:4px 0 4px 24px;font-size:13px;}
-.asi-toc .toc-count{color:var(--texto-sec);margin-left:8px;}
+.asi-toc .toc-count{color:var(--faint);margin-left:8px;}
 
 /* ---- noticias ---- */
-.asi-content .news-month{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--azul-verdoso);margin:48px 0 16px;padding:0;border:none;}
-.news-item{padding:24px;margin:0 0 16px;background:var(--blanco);border:1px solid var(--borde);border-radius:4px;scroll-margin-top:32px;}
+.asi-content .news-month{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--sec);margin:48px 0 16px;padding:0;border:none;}
+.news-item{padding:24px;margin:0 0 16px;background:var(--card);border:1px solid var(--borde);border-radius:4px;scroll-margin-top:32px;}
 .news-head{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:8px;}
-.news-date{font-size:13px;font-weight:700;color:var(--azul-verdoso);}
+.news-date{font-size:13px;font-weight:700;color:var(--sec);}
 .asi-content .news-item h3{margin:0 0 16px;font-size:20px;line-height:1.25;}
 .asi-content .news-item p{font-size:16px;line-height:1.6;margin:0 0 16px;}
 .news-nodes{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;}
 .news-nodes .node-ref{margin-left:0;}
-.news-sources{font-size:13px;color:var(--azul-verdoso);line-height:1.6;}
+.news-sources{font-size:13px;color:var(--sec);line-height:1.6;}
 .asi-content .news-sources a{font-size:13px;}
 
 /* ---- novedades del mapa (notas de versión) ---- */
-.asi-toc .toc-date{display:block;color:var(--texto-sec);font-size:12px;margin-bottom:0;}
-.asi-toc li.active .toc-date{color:var(--azul-verdoso);}
-.asi-content p.rel-stats{font-size:14px;color:var(--azul-verdoso);margin:-32px 0 48px;}
+.asi-toc .toc-date{display:block;color:var(--faint);font-size:12px;margin-bottom:0;}
+.asi-toc li.active .toc-date{color:var(--sec);}
+.asi-content p.rel-stats{font-size:14px;color:var(--sec);margin:-32px 0 48px;}
 .rel{scroll-margin-top:32px;margin-bottom:64px;}
-.asi-content p.rel-date{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--azul-verdoso);margin:0 0 8px;}
-.rel-latest{font-size:11px;font-weight:700;color:var(--azul-oscuro);background:var(--amarillo);border-radius:4px;padding:2px 8px;margin-left:8px;vertical-align:2px;letter-spacing:.08em;}
+.asi-content p.rel-date{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--sec);margin:0 0 8px;}
+.rel-latest{font-size:11px;font-weight:700;color:var(--text);background:var(--amarillo);border-radius:4px;padding:2px 8px;margin-left:8px;vertical-align:2px;letter-spacing:.08em;}
 .asi-content .rel h2{font-size:28px;line-height:1.15;}
-.asi-content p.rel-summary{font-size:16px;color:var(--azul-oscuro);}
-.asi-content h3.rel-kind{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin:32px 0 16px;display:flex;align-items:center;gap:8px;color:var(--azul-verdoso);}
-.rel-kind::before{content:'';width:8px;height:8px;border-radius:9999px;background:var(--azul-verdoso);}
-.rel-kind.k-new::before{background:var(--azul-oscuro);}
+.asi-content p.rel-summary{font-size:16px;color:var(--text);}
+.asi-content h3.rel-kind{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin:32px 0 16px;display:flex;align-items:center;gap:8px;color:var(--sec);}
+.rel-kind::before{content:'';width:8px;height:8px;border-radius:9999px;background:var(--sec);}
+.rel-kind.k-new::before{background:var(--text);}
 .rel-kind.k-updated::before{background:var(--amarillo);}
-.rel-kind.k-improved::before{background:var(--azul-claro);}
+.rel-kind.k-improved::before{background:var(--hover);}
 .rel-list{list-style:none;padding:0;margin:0 0 16px;max-width:68ch;}
 .rel-list li{font-size:16px;line-height:1.6;padding:0 0 16px;border-bottom:1px solid var(--borde);margin-bottom:16px;}
 .rel-list li:last-child{border-bottom:none;}

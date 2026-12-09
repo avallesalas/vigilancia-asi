@@ -52,6 +52,10 @@
               "nodes": []
             },
             {
+              "text": "Modo oscuro: se activa solo si tu dispositivo lo usa, y un botón arriba a la derecha permite cambiarlo a mano. Recuerda tu elección.",
+              "nodes": []
+            },
+            {
               "text": "En las fichas, la etiqueta «verificado» pasa a verde y «sin verificar» a amarillo, y el tipo de organización se marca con un punto de color.",
               "nodes": []
             }

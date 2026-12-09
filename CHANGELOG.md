@@ -19,7 +19,11 @@ Cambio de aspecto pedido por el usuario en todo el sitio; no toca datos.
   texto blanco; «sin verificar» en amarillo con texto azul oscuro.
 - Citas de `asi.html`: tarjeta blanca en lugar de filete de color a la izquierda.
 - Páginas de contenido con barra azul oscura de marca arriba.
-- Sin modo oscuro todavía.
+- Modo oscuro (`assets/theme.js`): sigue la preferencia del sistema y un botón en la
+  esquina superior derecha lo cambia a mano; la elección se guarda en el navegador.
+  El manual GEDOS se usa como inspiración, no al pie de la letra: en oscuro se
+  aclaran los colores de nodos y aristas (`#C0D6EB` para investigación, `#5BA7CC`,
+  `#E0826A`, `#E8574B`, `#F09A3E`) para que se lean sobre azul oscuro.
 
 ## 2026-12-09 (nodo nuevo: Amazon)
 
