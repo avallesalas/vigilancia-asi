@@ -18,6 +18,19 @@
               ]
             }
           ]
+        },
+        {
+          "kind": "updated",
+          "items": [
+            {
+              "text": "Noticias recoge ya diciembre: la petición de Microsoft de una ley de seguridad de la IA, la declaración de nueve empresas a favor de la criptografía poscuántica, lo que dicen Anthropic y OpenAI sobre las debilidades que han encontrado y la propuesta de Anthropic para medir el ritmo de los modelos. También entran tres noticias de finales de noviembre: la prueba de la hipótesis de Riemann hecha con Claude y certificada en Lean, el aplazamiento del próximo modelo de Anthropic y la carta del instituto británico de seguridad al primer ministro.",
+              "nodes": [
+                "anthropic",
+                "openai",
+                "uk-aisi"
+              ]
+            }
+          ]
         }
       ]
     },

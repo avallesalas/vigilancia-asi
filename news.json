@@ -2,11 +2,81 @@
   "_comment": "Noticias para noticias.html. Mismas reglas que data.json: cada noticia lleva fuente real (nunca inventada) y confidence. 'nodes' son ids reales de data.json (se muestran como enlaces al mapa). 'date' es YYYY-MM-DD o YYYY-MM si sólo se conoce el mes. Los periodos se listan del más reciente al más antiguo.",
   "periods": [
     {
+      "id": "2026-dic",
+      "label": "Dic. 2026",
+      "title": "Diciembre de 2026",
+      "intro": "Qué ha pasado en el mundo de la AGI y la superinteligencia en diciembre de 2026: la industria pide regulación, los laboratorios debaten cómo medir el ritmo de los modelos y nueve empresas respaldan la migración a criptografía poscuántica. Recopilado en la investigación del mapa del 9 de diciembre de 2026.",
+      "items": [
+        {
+          "date": "2026-12-08",
+          "title": "Microsoft pide al Congreso de EE. UU. una ley de seguridad de la IA en la primera mitad de 2027",
+          "body": "Brad Smith, presidente de Microsoft, publica en el blog oficial de la empresa un texto y un libro blanco en los que pide al Congreso una ley bipartidista de seguridad de la IA en la primera mitad de 2027. Propone cinco pasos: límites legales al desarrollo y uso de las capacidades de IA más peligrosas, con las que sirven para romper cifrado como ejemplo; regulación de los modelos de frontera, con evaluaciones del gobierno; exigir a los proveedores de nube que conozcan a los clientes que acceden a los modelos; capacidad de respuesta ante incidentes; y más cooperación internacional. El texto sostiene que el sector «no se salvará solo» y que la pérdida de control de la IA «ya no es un riesgo teórico, sino un problema práctico». Cita como avances recientes el periodo de espera que Anthropic dice que probará antes de usar un modelo nuevo para entrenar el siguiente, y el apoyo de OpenAI a nuevas normas de seguridad basadas en una métrica común.",
+          "nodes": ["anthropic", "openai"],
+          "sources": [
+            { "label": "Brad Smith, «AI safety can't wait» (blog oficial de Microsoft, 8-dic-2026)", "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" }
+          ],
+          "confidence": "verified"
+        },
+        {
+          "date": "2026-12-05",
+          "title": "Anthropic y OpenAI dicen que encontraron debilidades en parte de la criptografía actual al probar modelos sin publicar",
+          "body": "En una declaración conjunta, Anthropic y OpenAI cuentan que sus investigadores encontraron por separado, probando modelos todavía sin publicar, debilidades en parte de la criptografía que protege internet. Aclaran que están en las matemáticas subyacentes y que siempre han existido, que no afectan a los estándares poscuánticos del NIST y que no suponen una amenaza inmediata para el público. Las comunicaron al gobierno de EE. UU., que las citó en su anuncio del 2 de diciembre. Ambas empresas adelantan la migración de sus propios sistemas a la primera mitad de 2027, han restringido el acceso a los hallazgos, no publican sus métodos y refuerzan las salvaguardas para que sus modelos no ayuden a desarrollar ataques a criptografía de uso general.",
+          "nodes": ["anthropic", "openai"],
+          "sources": [
+            { "label": "Declaración conjunta de Anthropic y OpenAI (Anthropic, 5-dic-2026)", "url": "https://www.anthropic.com/news/joint-statement-cryptography" }
+          ],
+          "confidence": "verified"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Anthropic publica su curva de pérdida de preentrenamiento y propone medidas conjuntas para marcar el ritmo",
+          "body": "Jared Kaplan, cofundador y director científico de Anthropic, responde a la publicación del mes anterior en la que Jakub Pachocki, científico jefe de OpenAI, compartió la curva de pérdida de preentrenamiento de su empresa y propuso que los laboratorios se fijen «límites comunes» basados en ella. Anthropic publica la suya y dice que quiere colaborar en medidas compartidas. Kaplan sostiene que la pérdida sirve para prever la fuerza de un modelo, pero que como base de un límite tiene tres defectos: ignora lo que aporta el aprendizaje por refuerzo, es fácil de manipular y, si sólo se limita el preentrenamiento, los laboratorios dedicarían más esfuerzo al refuerzo, que podría ser un camino más peligroso. Añade que es mejor indicador que la computación total de entrenamiento, y que la mayoría de los modelos que Anthropic lanzó este año se entrenaron con menos de 1e26 FLOP.",
+          "nodes": ["anthropic", "openai"],
+          "sources": [
+            { "label": "Jared Kaplan, «Measuring model capabilities for pacing the frontier» (Anthropic, 4-dic-2026)", "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" }
+          ],
+          "confidence": "verified"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Nueve empresas tecnológicas respaldan la guía de EE. UU. para migrar a criptografía poscuántica",
+          "body": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI y Oracle publican una declaración conjunta en la que apoyan la guía del gobierno de EE. UU. que pide a las organizaciones migrar a los algoritmos poscuánticos del NIST y acelerar la transición lo antes posible. El texto es breve y no habla de los hallazgos de cada empresa; esos los cuentan Anthropic y OpenAI en su declaración del 5 de diciembre.",
+          "nodes": ["anthropic", "openai"],
+          "sources": [
+            { "label": "Declaración conjunta sobre la transición a la criptografía poscuántica (OpenAI, 2-dic-2026)", "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/" }
+          ],
+          "confidence": "verified"
+        }
+      ]
+    },
+    {
       "id": "2026-sep-nov",
       "label": "Sept.–nov. 2026",
       "title": "Septiembre a noviembre de 2026",
       "intro": "Qué ha pasado en el mundo de la AGI y la superinteligencia entre septiembre y noviembre de 2026: demandas contra los laboratorios, leyes, nuevos institutos y evaluaciones externas. Recopilado en la investigación del mapa del 22 de noviembre de 2026.",
       "items": [
+        {
+          "date": "2026-11-30",
+          "title": "Anthropic aplaza al menos seis semanas el entrenamiento de su próximo modelo",
+          "body": "Dario Amodei publica en su web la segunda parte de «We Must Pace the Frontier». Propone cinco principios para una ley y cuenta qué hace ya Anthropic por su cuenta. Entre esas medidas, la empresa retrasa el preentrenamiento de su próximo modelo al menos seis semanas, de noviembre a enero, sobre todo para mejorar la seguridad de los pesos del modelo y la calidad de su alineamiento. Amodei aclara que el retraso no se debe a ningún incidente de seguridad ni a una preocupación creíble de que hubiera ocurrido, y que se ampliará si en enero Anthropic no está satisfecha con sus avances. También cuenta que ha trasladado a docenas de empleados técnicos de los equipos de capacidades a los de alineamiento y seguridad (y que está moviendo a más de 100 más), que ha montado clústeres de cómputo restringidos para entrenar sus modelos más sensibles, y que probará, como experimento, no usar un modelo nuevo durante sus primeros 14 días para investigación que mejore a los siguientes.",
+          "nodes": ["anthropic"],
+          "sources": [
+            { "label": "Dario Amodei, «We Must Pace the Frontier, Part 2» (noviembre de 2026)", "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2" },
+            { "label": "Euronews, repaso de 2026 en seguridad de la IA (fecha del 30-nov, 9-dic-2026)", "url": "https://www.euronews.com/2026/12/09/rogue-agents-shelved-models-and-calls-to-slow-down-what-happened-in-ai-safety-in-2026" }
+          ],
+          "confidence": "verified"
+        },
+        {
+          "date": "2026-11-29",
+          "title": "El instituto de seguridad de la IA del Reino Unido avisa a Burnham de que no hay pruebas de que las técnicas actuales basten",
+          "body": "Henry de Zoete (director) y Nate Burnikell (director de investigación) del AI Security Institute escriben el 29 de noviembre al primer ministro, Andy Burnham, una carta que Downing Street publica el 30. Resumen: las capacidades de la IA avanzan rápido y las empresas ya usan IA para construir sus próximos modelos, con indicios de que eso acelera el desarrollo. Hasta dónde llegará es muy incierto, incluido si la IA podría construir IA más capaz sin intervención humana (automejora recursiva). Las técnicas de seguridad actuales tienen limitaciones importantes y no hay pruebas fiables de que vayan a bastar para sistemas sustancialmente más capaces. El instituto avisa de que las cifras de OpenAI y Anthropic son autodeclaradas y sin auditar y de que el informe de METR estaba muy censurado, y de que los modelos más capaces se usan dentro de las empresas durante meses antes de publicarse, lo que ensancha la brecha entre la frontera y lo que saben gobiernos y público. Añade que no hay estándares acordados de gestión de riesgos ni forma de verificar que una empresa hace lo que dice. La carta aclara que no trata los beneficios de la IA.",
+          "nodes": ["uk-aisi", "anthropic", "openai", "metr"],
+          "sources": [
+            { "label": "Carta del AI Security Institute al primer ministro, texto (GOV.UK, 30-nov-2026)", "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf" },
+            { "label": "Ficha de la carta en GOV.UK", "url": "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026" }
+          ],
+          "confidence": "verified"
+        },
         {
           "date": "2026-11-23",
           "title": "La ONU pide en Bridgetown abrir conversaciones sobre un marco común de riesgos de la IA",
@@ -16,6 +86,20 @@
             { "label": "UN News, 23-nov-2026", "url": "https://news.un.org/en/story/2026/11/1168861" },
             { "label": "UN News, presentación de la cumbre (20-nov-2026)", "url": "https://news.un.org/en/story/2026/11/1168854" },
             { "label": "Lista de firmantes del llamamiento (Presidencia de Finlandia)", "url": "https://www.presidentti.fi/en/a-call-for-control-of-frontier-ai-models/" }
+          ],
+          "confidence": "verified"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "Un matemático de Anthropic anuncia una prueba de la hipótesis de Riemann hecha con Claude y la comunidad de Lean certifica su corrección formal",
+          "body": "Levent Alpöge, matemático de Anthropic, publica en su web personal una nota de cuatro páginas en la que dice creer haber descubierto, trabajando con Claude, una prueba de la hipótesis de Riemann, y que el método extiende a la hipótesis generalizada. La acompaña un archivo de Lean (el lenguaje que comprueba cada paso lógico) de 175.187 ficheros y 17,4 millones de líneas, sin comentarios. El 21 de noviembre, Lean FRO y la Mathlib Initiative declaran en un comunicado conjunto tener «plena confianza» en que la prueba es correcta y certifican que lo que demuestra es exactamente el enunciado de la hipótesis de Riemann tal como lo define Mathlib. Lo respaldan con la compilación reproducida por decenas de personas, dos herramientas que comparan el enunciado y varios verificadores independientes, dos de ellos con una prueba formal de que no pueden aceptar una prueba falsa. Las comprobaciones de Andrew Sutherland (MIT) cubren cinco teoremas: la hipótesis de Riemann y la generalizada para las funciones L de Dirichlet, no para otras familias de funciones L. El 25 de noviembre se publican en un repositorio de terceros dos versiones más cortas de la prueba, de 477.124 y 112.827 líneas, que Sutherland también comprueba. Ese mismo 20 de noviembre, la Association for Human Mathematics publica un comunicado en el que sostiene que ningún ser humano puede responsabilizarse del documento ni entenderlo, que ningún matemático puede confirmar con plena certeza que la prueba es correcta (antes de la certificación del día 21), y que las empresas de IA necesitan supervisión democrática. Lo verificado es la corrección formal; los comunicados de Lean y Mathlib esperan que otros expliquen las ideas de la prueba.",
+          "nodes": ["anthropic"],
+          "sources": [
+            { "label": "Levent Alpöge, nota «remark» (alpo.ge, 20-nov-2026)", "url": "https://alpo.ge/remark.pdf" },
+            { "label": "Declaración conjunta de Lean FRO y Mathlib Initiative (21-nov-2026)", "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/" },
+            { "label": "Andrew Sutherland (MIT), ficheros de verificación de la prueba original", "url": "https://math.mit.edu/~drew/grh/" },
+            { "label": "Andrew Sutherland (MIT), verificación de las versiones más cortas (25-nov-2026)", "url": "https://math.mit.edu/~drew/shortgrh/" },
+            { "label": "Association for Human Mathematics, comunicado sobre la prueba anunciada (20-nov-2026)", "url": "https://www.ahmath.org/statements" }
           ],
           "confidence": "verified"
         },

@@ -2,6 +2,48 @@
 
 Formato: fecha, qué cambió, qué se verificó en esa sesión.
 
+## 2026-12-09 (Noticias: barrido de las últimas dos semanas)
+
+- **`news.json`**: periodo nuevo `2026-dic` con 4 noticias `verified`, cada una
+  con la fuente primaria leída el 2026-12-09: Microsoft, «AI safety can't wait»
+  (8-dic, blog oficial); declaración conjunta sobre criptografía poscuántica de
+  Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI y Oracle
+  (2-dic, texto de OpenAI); declaración de Anthropic y OpenAI sobre debilidades
+  criptográficas (5-dic, texto de Anthropic); y el artículo de Kaplan sobre medir
+  el ritmo de los modelos (4-dic, anthropic.com). Se corrige un error de la
+  propia sesión: la declaración colectiva del 2-dic y la bilateral del 5-dic son
+  dos hechos distintos.
+- **Periodo `2026-sep-nov`**: el aplazamiento del entrenamiento de Anthropic
+  (`verified`): leída la sección "Voluntary Actions" del ensayo «We Must Pace
+  the Frontier, Part 2» en darioamodei.com/post/we-must-pace-the-frontier-part-2
+  (fecha "November 2026"; el día 30 sale de Euronews). Una primera búsqueda
+  concluyó por error que el ensayo no estaba publicado; lo localizó el usuario.
+  Y la carta del AISI británico a Burnham (29-nov, `verified`): leídas las
+  páginas 1 a 3 del PDF de GOV.UK (la primera vez sólo se miró la ficha de la
+  página, sin seguir el enlace al PDF). La noticia se reescribe con lo que dice
+  la carta; se retiran las salvaguardas de Burnham y la cita de «no known
+  methods», que venían sólo de Pinsent Masons y no aparecen en las páginas
+  leídas.
+- **Noticia de la hipótesis de Riemann (20-nov, `verified`)**: fuentes primarias
+  leídas: la nota de Alpöge (alpo.ge/remark.pdf; leída la primera página: dice
+  «I believe I have, working with Claude, discovered a proof»), el comunicado
+  conjunto de Lean FRO y Mathlib Initiative (blog de la comunidad Lean, 21-nov) y
+  las dos páginas de verificación de Sutherland (MIT), que dan las cifras (175.187
+  ficheros, 17.374.215 líneas) y acotan el alcance (RH y GRH para funciones L de
+  Dirichlet). Esa lectura añade un hecho que los medios no recogían: el 25-nov
+  se publicaron versiones más cortas de la prueba (477.124 y 112.827 líneas).
+  El comunicado de la Association for Human Mathematics (ahmath.org/statements,
+  fechado el 20-nov, anterior a la certificación del 21) lo localizó el usuario;
+  entra en la noticia leído en su web. No se incluyen, por no tener fuente
+  primaria leída, los preprints que sostienen que la formalización es inválida.
+- Sin nodo nuevo: Microsoft no está en el mapa (ver `research/candidatos.md`).
+- No incluido por falta de fuente primaria: propuesta bipartidista de la Cámara
+  de EE. UU. y marco de ITI (7-dic), organismo común de estándares de los tres
+  laboratorios ("SAFA", un único medio), Manchester Compact más allá de lo citado
+  por Pinsent Masons, foro de Hong Kong (2-dic) y respuesta del ministerio chino
+  de Exteriores, MLex sobre el instituto coreano (8-dic, de pago). Sin novedad
+  localizada en UE, Japón, India, Golfo ni América Latina para la ventana.
+
 ## 2026-12-09 (nodo nuevo: Existential Risk Scenarios from AI: A Systematic Review)
 
 Aprobado por el usuario desde `research/candidatos.md`.
