@@ -62,7 +62,7 @@ function nodeDetailHTML(n){
   const lastChecked = n.last_checked ? `<div class="popup-footnote">id: ${n.id} · verificado por última vez: ${n.last_checked}</div>` : '';
   return `<h2>${n.name}</h2>
     <div class="popup-badges">
-      <span class="badge" style="color:${TYPE_COLOR[n.type]};border-color:${TYPE_COLOR[n.type]}">${TYPE_LABEL[n.type]||n.type}</span>
+      <span class="badge" style="--c:${TYPE_COLOR[n.type]}">${TYPE_LABEL[n.type]||n.type}</span>
       <span class="badge">${n.country||''}</span>
       ${confBadge(n.confidence)}
     </div>
@@ -78,7 +78,7 @@ function edgeDetailHTML(e, byId){
     : `<div class="popup-links"><span class="not-found">fuente: not found</span></div>`;
   return `<h2>${s?s.name:e.source} → ${t?t.name:e.target}</h2>
     <div class="popup-badges">
-      <span class="badge" style="color:${style.color};border-color:${style.color}">${e.label}</span>
+      <span class="badge" style="--c:${style.color}">${e.label}</span>
       ${confBadge(e.confidence)}
     </div>
     <p>${e.desc||''}</p>${sourceHtml}`;
@@ -207,7 +207,7 @@ function buildForceGraph(container, nodesIn, edgesIn, focusId){
       .attr('x', 8).attr('y', b.y0)
       .attr('width', width-16).attr('height', b.y1-b.y0)
       .attr('fill', 'none')
-      .attr('stroke', 'var(--panel-border)')
+      .attr('stroke', 'var(--borde)')
       .attr('stroke-width', 1.5)
       .attr('rx', 10);
     bandsG.append('text')
@@ -261,7 +261,7 @@ function buildForceGraph(container, nodesIn, edgesIn, focusId){
     if(d.type==='frontier-lab'){
       sel.append('polygon')
         .attr('points', octagonPoints(24))
-        .attr('fill', '#161C24')
+        .attr('fill', 'var(--node-fill)')
         .attr('stroke', TYPE_COLOR[d.type])
         .attr('stroke-width', 3.5);
     } else if(d.type==='document'){
@@ -270,7 +270,7 @@ function buildForceGraph(container, nodesIn, edgesIn, focusId){
       const w=44,h=26,x=-w/2,y=-h/2,fold=9;
       sel.append('path')
         .attr('d', `M${x},${y} H${x+w-fold} L${x+w},${y+fold} V${y+h} H${x} Z`)
-        .attr('fill', '#161C24')
+        .attr('fill', 'var(--node-fill)')
         .attr('stroke', TYPE_COLOR[d.type])
         .attr('stroke-width', 2)
         .attr('stroke-linejoin', 'round');
@@ -283,7 +283,7 @@ function buildForceGraph(container, nodesIn, edgesIn, focusId){
     } else {
       sel.append('circle')
         .attr('r', 16)
-        .attr('fill', '#161C24')
+        .attr('fill', 'var(--node-fill)')
         .attr('stroke', TYPE_COLOR[d.type])
         .attr('stroke-width', 2);
     }

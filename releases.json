@@ -43,6 +43,19 @@
               ]
             }
           ]
+        },
+        {
+          "kind": "improved",
+          "items": [
+            {
+              "text": "Nuevo aspecto en todo el sitio: cabecera azul oscura, tipografía Nunito Sans y una paleta más sobria. El mapa se ve ahora sobre fondo blanco.",
+              "nodes": []
+            },
+            {
+              "text": "En las fichas, la etiqueta «verificado» pasa a verde y «sin verificar» a amarillo, y el tipo de organización se marca con un punto de color.",
+              "nodes": []
+            }
+          ]
         }
       ]
     },

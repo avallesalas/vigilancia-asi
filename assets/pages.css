@@ -1,42 +1,43 @@
-/* Páginas "Noticias" y "Cambios en el mapa". Reutilizan el esqueleto de
+/* Páginas "Noticias" y "Novedades del mapa". Reutilizan el esqueleto de
    asi.css (índice lateral + columna de contenido) y añaden lo propio. */
 
-.page-nav{margin:0 0 28px;display:flex;gap:16px;flex-wrap:wrap;}
-.page-nav a{font-size:12px;}
-.page-status{color:var(--muted);font-family:'JetBrains Mono',monospace;font-size:12.5px;}
+.page-nav{margin:0 0 32px;display:flex;gap:24px;flex-wrap:wrap;}
+.page-nav a{font-size:14px;font-weight:700;}
+.page-status{color:var(--azul-verdoso);font-size:14px;}
 
 /* ---- índice: subniveles ---- */
-.asi-toc ol ol{margin:2px 0 6px;gap:0;}
+.asi-toc ol ol{margin:0 0 8px;gap:0;}
 .asi-toc ol ol li{border-left:none;}
-.asi-toc ol ol a{padding:3px 0 3px 22px;font-size:11px;}
-.asi-toc .toc-count{color:#4B5A6B;margin-left:4px;}
+.asi-toc ol ol a{padding:4px 0 4px 24px;font-size:13px;}
+.asi-toc .toc-count{color:var(--texto-sec);margin-left:8px;}
 
 /* ---- noticias ---- */
-.news-month{font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:34px 0 14px;}
-.news-item{padding:18px 20px;margin:0 0 14px;background:var(--panel);border:1px solid var(--panel-border);border-radius:10px;scroll-margin-top:24px;}
-.news-head{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px;}
-.news-date{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--muted);}
-.asi-content .news-item h3{margin:0 0 10px;font-size:16.5px;line-height:1.4;}
-.asi-content .news-item p{font-size:14.5px;line-height:1.7;margin:0 0 12px;}
-.news-nodes{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px;}
+.asi-content .news-month{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--azul-verdoso);margin:48px 0 16px;padding:0;border:none;}
+.news-item{padding:24px;margin:0 0 16px;background:var(--blanco);border:1px solid var(--borde);border-radius:4px;scroll-margin-top:32px;}
+.news-head{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:8px;}
+.news-date{font-size:13px;font-weight:700;color:var(--azul-verdoso);}
+.asi-content .news-item h3{margin:0 0 16px;font-size:20px;line-height:1.25;}
+.asi-content .news-item p{font-size:16px;line-height:1.6;margin:0 0 16px;}
+.news-nodes{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;}
 .news-nodes .node-ref{margin-left:0;}
-.news-sources{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--muted);line-height:1.7;}
-.asi-content .news-sources a{font-family:'JetBrains Mono',monospace;font-size:11.5px;}
+.news-sources{font-size:13px;color:var(--azul-verdoso);line-height:1.6;}
+.asi-content .news-sources a{font-size:13px;}
 
 /* ---- novedades del mapa (notas de versión) ---- */
-.asi-toc .toc-date{display:block;color:#4B5A6B;font-size:10.5px;margin-bottom:1px;}
-.asi-toc li.active .toc-date{color:var(--research);opacity:.7;}
-.asi-content p.rel-stats{font-family:'JetBrains Mono',monospace;font-size:12.5px;color:var(--muted);margin:-8px 0 32px;}
-.rel{scroll-margin-top:24px;margin-bottom:56px;}
-.asi-content p.rel-date{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--research);margin:0 0 6px;}
-.rel-latest{font-size:10px;color:var(--bg);background:var(--research);border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:1px;}
-.asi-content .rel h2{font-size:20px;line-height:1.35;}
-.asi-content p.rel-summary{font-size:15.5px;color:var(--text);}
-.asi-content h3.rel-kind{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.06em;margin:22px 0 10px;display:flex;align-items:center;gap:8px;color:var(--muted);}
-.rel-kind::before{content:'';width:8px;height:8px;border-radius:2px;background:var(--muted);}
-.rel-kind.k-new::before{background:var(--research);}
-.rel-kind.k-updated::before{background:var(--funding);}
-.rel-kind.k-improved::before{background:var(--policy);}
-.rel-list{list-style:none;padding:0;margin:0 0 8px;max-width:68ch;}
-.rel-list li{font-size:14.5px;line-height:1.65;padding:0 0 12px 14px;border-left:1px solid var(--panel-border);margin-bottom:10px;}
-.rel-list .news-nodes{margin:8px 0 0;}
+.asi-toc .toc-date{display:block;color:var(--texto-sec);font-size:12px;margin-bottom:0;}
+.asi-toc li.active .toc-date{color:var(--azul-verdoso);}
+.asi-content p.rel-stats{font-size:14px;color:var(--azul-verdoso);margin:-32px 0 48px;}
+.rel{scroll-margin-top:32px;margin-bottom:64px;}
+.asi-content p.rel-date{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--azul-verdoso);margin:0 0 8px;}
+.rel-latest{font-size:11px;font-weight:700;color:var(--azul-oscuro);background:var(--amarillo);border-radius:4px;padding:2px 8px;margin-left:8px;vertical-align:2px;letter-spacing:.08em;}
+.asi-content .rel h2{font-size:28px;line-height:1.15;}
+.asi-content p.rel-summary{font-size:16px;color:var(--azul-oscuro);}
+.asi-content h3.rel-kind{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin:32px 0 16px;display:flex;align-items:center;gap:8px;color:var(--azul-verdoso);}
+.rel-kind::before{content:'';width:8px;height:8px;border-radius:9999px;background:var(--azul-verdoso);}
+.rel-kind.k-new::before{background:var(--azul-oscuro);}
+.rel-kind.k-updated::before{background:var(--amarillo);}
+.rel-kind.k-improved::before{background:var(--azul-claro);}
+.rel-list{list-style:none;padding:0;margin:0 0 16px;max-width:68ch;}
+.rel-list li{font-size:16px;line-height:1.6;padding:0 0 16px;border-bottom:1px solid var(--borde);margin-bottom:16px;}
+.rel-list li:last-child{border-bottom:none;}
+.rel-list .news-nodes{margin:16px 0 0;}

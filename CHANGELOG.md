@@ -2,6 +2,25 @@
 
 Formato: fecha, qué cambió, qué se verificó en esa sesión.
 
+## 2026-12-09 (rediseño visual: identidad GEDOS)
+
+Cambio de aspecto pedido por el usuario en todo el sitio; no toca datos.
+
+- Sistema de diseño GEDOS (G2): paleta, Nunito Sans (sustituye a Space Grotesk y
+  JetBrains Mono), espaciado y radios del manual. Tema claro con cabecera y pie en
+  azul oscuro y discos decorativos con degradado; el amarillo sólo para el
+  antetítulo, la pestaña activa y las etiquetas de «último» y «sin verificar».
+- Mapa: tarjeta blanca; los 9 tipos de nodo usan la serie de colores de gráficos,
+  con el rojo de riesgo (`#C8453B`) para los laboratorios de frontera y el azul
+  suave de la gama de apoyo (`#7FA9C9`) para «red / comunidad». `#C96B4F`
+  (documentos) y `#C8453B` se parecen: se distinguen por forma y por banda.
+- Insignias de la ficha: un punto de color y texto azul oscuro, no texto de color
+  (el amarillo no se lee sobre blanco). «Verificado» en verde de estado con
+  texto blanco; «sin verificar» en amarillo con texto azul oscuro.
+- Citas de `asi.html`: tarjeta blanca en lugar de filete de color a la izquierda.
+- Páginas de contenido con barra azul oscura de marca arriba.
+- Sin modo oscuro todavía.
+
 ## 2026-12-09 (nodo nuevo: Amazon)
 
 Aprobado por el usuario desde `research/candidatos.md`, tras aplicar el criterio de
