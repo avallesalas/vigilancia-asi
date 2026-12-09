@@ -18,6 +18,12 @@
               ]
             },
             {
+              "text": "Amazon, que ha publicado un marco de seguridad para sus modelos de frontera donde la pérdida de control figura como riesgo crítico. Enlaza con los compromisos de la Cumbre de Seúl y el Frontier Model Forum.",
+              "nodes": [
+                "amazon"
+              ]
+            },
+            {
               "text": "Microsoft AI, la organización de IA de Microsoft dirigida por Mustafa Suleyman, que según su director trabaja en un modelo de frontera propio que aún no ha publicado. Enlaza con los compromisos de la Cumbre de Seúl, el Frontier Model Forum y la Llamada de París, de los que forma parte Microsoft.",
               "nodes": [
                 "microsoft-ai"

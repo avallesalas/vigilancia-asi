@@ -2,6 +2,28 @@
 
 Formato: fecha, qué cambió, qué se verificó en esa sesión.
 
+## 2026-12-09 (nodo nuevo: Amazon)
+
+Aprobado por el usuario desde `research/candidatos.md`, tras aplicar el criterio de
+implicación activa en riesgos de ASI a los firmantes de Seúl sin nodo.
+
+- **Nodo `amazon`** (`frontier-lab`, `verified`). Fuente: su Frontier Model Safety
+  Framework actualizado (PDF "9-2026"), leído por capturas en las páginas 1 a 6 (las
+  páginas 7 a 11 no): define la pérdida de control como dominio de riesgo crítico. Fundación
+  (1994, año): 10-K de 2016 en sec.gov, leído ("incorporated in 1994 in the state of
+  Washington"). Nodo de la empresa, no de una división (no se verificó el nombre
+  ni la dirección actual de su organización de IA). Dirección (Andy Jassy, CEO) vista en
+  aboutamazon.com.
+- **2 aristas** (`verified`, `network`): `seoul-frontier-ai-commitments` y
+  `frontier-model-forum` ("miembro"; la `desc` del Forum ya contaba su ingreso de mayo
+  de 2024, sin releer ese anuncio). Sin arista con la Paris Call: no figura en la lista del
+  Elíseo.
+- Evaluados y no incluidos (en `research/descartados.md`): NVIDIA (su marco dice que no
+  desarrolla modelos de frontera) y Cohere (su marco se centra en riesgos de empresa y
+  descarta los especulativos). Magic cumple el criterio con reservas (política de 2024
+  marcada como desactualizada) y queda pendiente de su actualización. Inflection AI y 01.ai:
+  sin marco encontrado.
+
 ## 2026-12-09 (nodo nuevo: Microsoft AI)
 
 Aprobado por el usuario desde `research/candidatos.md`, incluido el tipo `frontier-lab`.

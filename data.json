@@ -1399,6 +1399,22 @@
       "confidence": "verified",
       "source": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/",
       "last_checked": "2026-12-09"
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "type": "frontier-lab",
+      "country": "EE. UU.",
+      "founded": "1994",
+      "founded_precision": "year",
+      "leadership": [
+        "Andy Jassy (CEO)"
+      ],
+      "desc": "Empresa de comercio electrónico y servicios en la nube (AWS) que desarrolla sus propios modelos de IA, la familia Nova. Ha publicado un marco de seguridad para sus modelos de frontera que incluye la pérdida de control entre sus dominios de riesgo crítico, y es miembro del Frontier Model Forum.",
+      "url": "https://www.amazon.science/publications/amazons-frontier-model-safety-framework",
+      "confidence": "verified",
+      "source": "https://cdn.amazon.science/a0/4f/bca5cb32495280835d9370a466b7/amazon-fmsf-9-2026.pdf",
+      "last_checked": "2026-12-09"
     }
   ],
   "edges": [
@@ -2967,6 +2983,24 @@
       "desc": "Microsoft, matriz de Microsoft AI, figura entre las empresas firmantes de la Paris Call for AI Safety and Security (9 de noviembre de 2026), que compromete a los desarrolladores a instalar mecanismos para detener sus modelos y a facilitar su evaluación independiente.",
       "confidence": "verified",
       "source_ref": "https://www.elysee.fr/en/emmanuel-macron/2026/11/09/paris-call-for-ai-safety-and-security"
+    },
+    {
+      "source": "seoul-frontier-ai-commitments",
+      "target": "amazon",
+      "type": "network",
+      "label": "cofirmante (Seúl, 2024)",
+      "desc": "Amazon firmó los Frontier AI Safety Commitments en la Cumbre de IA de Seúl, mayo de 2024.",
+      "confidence": "verified",
+      "source_ref": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024"
+    },
+    {
+      "source": "frontier-model-forum",
+      "target": "amazon",
+      "type": "network",
+      "label": "miembro",
+      "desc": "Amazon figura entre los miembros actuales del Frontier Model Forum, junto con Anthropic, Google, Meta, Microsoft y OpenAI.",
+      "confidence": "verified",
+      "source_ref": "https://www.frontiermodelforum.org/membership/"
     }
   ]
 }
