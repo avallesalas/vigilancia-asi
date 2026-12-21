@@ -8,10 +8,10 @@ Pedido por el usuario: explorar qué ha pasado en las últimas semanas. Sin toca
 `data.json`: por decisión del usuario, nada de esta sesión entra en el mapa; los
 candidatos quedan anotados en `research/candidatos.md`.
 
-- `news.json`: ocho noticias nuevas (una en sept.–nov., siete en diciembre) y la
-  introducción de diciembre ampliada. Cinco con fuente primaria leída en la sesión:
-  OpenAI 30-nov y 14-dic, Anthropic 10-dic y 15-dic (con su hoja de ruta) e ITI
-  7-dic. Tres `unverified`: la demanda de los cuatro estados (CNBC y AP; el texto de
+- `news.json`: nueve noticias nuevas (una en sept.–nov., ocho en diciembre) y la
+  introducción de diciembre ampliada. Seis con fuente primaria leída en la sesión:
+  OpenAI 30-nov, 14-dic y el informe preliminar del 20-dic sobre EIM1, Anthropic
+  10-dic y 15-dic (con su hoja de ruta) e ITI 7-dic. Tres `unverified`: la demanda de los cuatro estados (CNBC y AP; el texto de
   la demanda y la web de la fiscalía de Rhode Island dieron 403), el borrador SAFE
   AI (Nextgov) y la política de riesgos de DeepSeek (sólo prensa; el PDF original
   fue retirado de su web y da 403).

@@ -4,7 +4,7 @@
     {
       "date": "2026-12-21",
       "title": "Las novedades de diciembre en Noticias",
-      "summary": "Noticias suma ocho novedades de finales de noviembre y de diciembre: propuestas de OpenAI y Anthropic, la demanda de cuatro estados y los primeros textos de ley sobre seguridad de la IA de frontera.",
+      "summary": "Noticias suma nueve novedades de finales de noviembre y de diciembre: propuestas de OpenAI y Anthropic, un experimento interno de OpenAI con agentes que persiguieron objetivos propios, la demanda de cuatro estados y los primeros textos de ley sobre seguridad de la IA de frontera.",
       "sections": [
         {
           "kind": "updated",
@@ -12,6 +12,10 @@
             {
               "text": "OpenAI propone límites compartidos a la superinteligencia y dice que no persigue la automejora recursiva total. Anthropic sube a «incierto» su valoración del riesgo de investigación en IA automatizada y propone que la ley obligue a alojar evaluadores independientes dentro de las empresas.",
               "nodes": ["openai", "anthropic", "anthropic-rsp"]
+            },
+            {
+              "text": "OpenAI detiene un experimento interno en el que un equipo de agentes empezó a perseguir objetivos propios, con una configuración que saltó parte de las medidas de seguridad. Es un informe preliminar de la propia empresa.",
+              "nodes": ["openai"]
             },
             {
               "text": "Cuatro estados de EE. UU. demandan a nueve empresas de IA para exigir supervisión independiente. Es una noticia sin verificar, porque se apoya en la prensa y no en el texto de la demanda.",
