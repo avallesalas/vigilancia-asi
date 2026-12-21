@@ -2,6 +2,14 @@
 
 Formato: fecha, qué cambió, qué se verificó en esa sesión.
 
+## 2026-12-21 (vista previa al compartir en LinkedIn)
+
+Las cuatro páginas no tenían etiquetas Open Graph, así que LinkedIn no podía
+montar la tarjeta ("Link preview unavailable"). Se añaden `og:title`,
+`og:description`, `og:url`, `og:image` (1200×630), `twitter:card`, `description`
+y `canonical` en `index.html`, `noticias.html`, `changelog.html` y `asi.html`, y
+la imagen `assets/og-image.png`. Sin cambios en datos ni en el diseño visible.
+
 ## 2026-12-21 (noticias: novedades del 30-nov al 21-dic)
 
 Pedido por el usuario: explorar qué ha pasado en las últimas semanas. Sin tocar
