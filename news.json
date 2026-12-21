@@ -5,8 +5,62 @@
       "id": "2026-dic",
       "label": "Dic. 2026",
       "title": "Diciembre de 2026",
-      "intro": "Qué ha pasado en el mundo de la AGI y la superinteligencia en diciembre de 2026: la industria pide regulación, los laboratorios debaten cómo medir el ritmo de los modelos y nueve empresas respaldan la migración a criptografía poscuántica. Recopilado en la investigación del mapa del 9 de diciembre de 2026.",
+      "intro": "Qué ha pasado en el mundo de la AGI y la superinteligencia en diciembre de 2026: la industria pide regulación, los laboratorios debaten cómo medir el ritmo de los modelos, OpenAI y Anthropic proponen límites y evaluadores independientes, cuatro estados de EE. UU. demandan a nueve empresas de IA y nueve empresas respaldan la migración a criptografía poscuántica. Recopilado en las investigaciones del mapa del 9 y del 21 de diciembre de 2026.",
       "items": [
+        {
+          "date": "2026-12",
+          "title": "DeepSeek publica una política de riesgos para sus modelos de pesos abiertos y la retira de su web",
+          "body": "A comienzos de diciembre, según la prensa, DeepSeek publica en su Centro de Transparencia un resumen de su política de gestión de riesgos sistémicos. Fija tres niveles según lo cerca que esté un modelo de la frontera y cuatro áreas de riesgo (ciberataques, riesgos químicos y biológicos, manipulación dañina y pérdida de control), y condiciona el lanzamiento de pesos abiertos a que el análisis de líneas rojas concluya con un margen de seguridad documentado internamente. En los días siguientes el documento desaparece de la web sin explicación: DeepSeek no ha dicho si lo retira, lo revisa o sigue vigente. La prensa no informa de ningún modelo retenido por esta política.",
+          "nodes": ["deepseek"],
+          "sources": [
+            { "label": "TechNode, sobre las condiciones de DeepSeek para publicar sus pesos más capaces (4-dic-2026)", "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/" },
+            { "label": "SCMP, sobre la posibilidad de mantener cerrados sus modelos más potentes", "url": "https://scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety" },
+            { "label": "FourWeekMBA, sobre la retirada del documento", "url": "https://fourweekmba.com/ai-deepseek-pulls-its-new-ai-risk-policy-from-its-website/" }
+          ],
+          "confidence": "unverified"
+        },
+        {
+          "date": "2026-12-16",
+          "title": "Cuatro estados de EE. UU. demandan a nueve empresas de IA para exigir supervisión independiente",
+          "body": "Los fiscales generales de Rhode Island, Kentucky, Nuevo México y New Hampshire presentan en un tribunal federal de Rhode Island una demanda contra Anthropic, OpenAI, Meta, Google (y su matriz Alphabet), SpaceX y las chinas Alibaba, DeepSeek, Moonshot AI y Z.ai. Piden supervisión independiente de seguridad, protección para los denunciantes y que se declare a las empresas responsables de los daños que causen sus modelos. Según AP, también que den acceso y datos a evaluadores externos, que dediquen al menos el 10 % de su cómputo a investigación en seguridad y que comuniquen los incidentes y los «casi incidentes». La medida cautelar que solicitan impediría a las empresas estadounidenses entrenar o lanzar modelos de alto riesgo hasta que demuestren que son seguros. No piden sanciones económicas ni restringir los modelos de uso común. Anthropic dice discrepar de las alegaciones pero apoyar una supervisión fuerte del gobierno; OpenAI, que el Congreso debe aprobar una ley de seguridad de la frontera y crear un regulador federal. En las primeras informaciones no constan respuestas de Google ni de Meta.",
+          "nodes": ["anthropic", "openai", "meta-msl", "spacexai", "deepseek", "alibaba-qwen", "moonshot-ai", "zhipu-ai"],
+          "sources": [
+            { "label": "CNBC, «Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns» (16-dic-2026)", "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html" },
+            { "label": "AP vía ABC7, «AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released» (16-dic-2026)", "url": "https://abc7news.com/story/ai-companies-sued-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/20168642/" }
+          ],
+          "confidence": "unverified"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "Anthropic propone que la ley obligue a alojar evaluadores independientes dentro de las empresas de frontera",
+          "body": "Anthropic publica siete principios para leyes que exijan que organizaciones de verificación independientes trabajen dentro de las empresas que desarrollan modelos de frontera. Plantea que la evaluación se centre en un conjunto definido de riesgos catastróficos; que los evaluadores revisen las prácticas de seguridad del desarrollador y hagan su propia valoración del riesgo; que los gobiernos puedan actuar sobre lo que encuentren; que tengan un acceso parecido al del personal interno de seguridad, con salvaguardas para la información sensible; que sus informes sean públicos, neutrales y basados en evidencia; que sean independientes de quienes evalúan; y que la política ayude a formar un sector más amplio y capaz de este tipo de evaluadores. La empresa urge a los legisladores a aprobar estas leyes en 2027. Su hoja de ruta de seguridad da por cumplido este objetivo el 18 de diciembre.",
+          "nodes": ["anthropic"],
+          "sources": [
+            { "label": "Anthropic, «Policy principles for embedding independent evaluators in frontier AI companies» (15-dic-2026)", "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators" },
+            { "label": "Anthropic, actualizaciones de la Frontier Safety Roadmap (dic-2026)", "url": "https://www.anthropic.com/responsible-scaling-policy/updates" }
+          ],
+          "confidence": "verified"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "OpenAI dice que no persigue la automejora recursiva total",
+          "body": "Kai Chen, responsable de alineamiento de OpenAI, y la empresa publican un texto sobre cómo mantener la comprensión humana del trabajo de la IA. OpenAI afirma que no persigue la automejora recursiva total, que define como un bucle cerrado en el que sistemas de IA diseñan, entrenan y usan generaciones sucesivas de modelos, y que pretende mantener esa automejora bajo dirección humana: antes de un entrenamiento a gran escala, un responsable humano presentará la evidencia experimental. Propone también ampliar la comprensión humana y limitar las capacidades de la IA en relación con ella, aunque reconoce que traducirlo en límites concretos sigue siendo una cuestión abierta. El texto no describe una revisión externa y lo presenta como un punto de partida.",
+          "nodes": ["openai"],
+          "sources": [
+            { "label": "OpenAI, «Preserving human understanding in the age of superintelligence» (14-dic-2026)", "url": "https://openai.com/index/preserving-human-understanding/" }
+          ],
+          "confidence": "verified"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Anthropic eleva a «incierto» el riesgo de I+D automatizada de IA y retrasa su próximo preentrenamiento",
+          "body": "Anthropic actualiza su Informe de Riesgos de agosto. El riesgo catastrófico de la I+D automatizada de IA pasa de «bajo» a «incierto»: la empresa dice que ya no puede afirmar con confianza que sea bajo, aunque tampoco considera justificado decir «medio» o «alto». El de desalineamiento catastrófico se mantiene en «bajo», pero según la empresa ha aumentado desde agosto, y lo atribuye a que su mejor modelo es bastante más capaz, no a un incidente interno. Anthropic dice que ha retrasado hasta enero el preentrenamiento de su próximo modelo de frontera, y que lo retrasará más si no está satisfecha con sus avances, y que prueba un periodo de espera de 14 días antes de usar modelos nuevos para investigar capacidades, que no estaba en vigor para los modelos de este informe. Entre las razones cita que ningún desarrollador de frontera tiene hoy una seguridad lo bastante fuerte para impedir que los atacantes más sofisticados y con más recursos roben los pesos de un modelo. Son valoraciones de la propia empresa.",
+          "nodes": ["anthropic", "anthropic-rsp"],
+          "sources": [
+            { "label": "Anthropic, «Updating the alignment and AI R&D risk assessments from our August Risk Report» (10-dic-2026)", "url": "https://www.anthropic.com/news/risk-report-updates" }
+          ],
+          "confidence": "verified"
+        },
         {
           "date": "2026-12-08",
           "title": "Microsoft pide al Congreso de EE. UU. una ley de seguridad de la IA en la primera mitad de 2027",
@@ -15,6 +69,16 @@
           "sources": [
             { "label": "Brad Smith, «AI safety can't wait» (blog oficial de Microsoft, 8-dic-2026)", "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" },
             { "label": "Mustafa Suleyman, «Governments must now define the safe frontier of AI development» (Microsoft AI, 8-dic-2026)", "url": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/" }
+          ],
+          "confidence": "verified"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "La patronal tecnológica ITI propone un marco federal no vinculante de seguridad para la IA de frontera",
+          "body": "ITI, la asociación del sector tecnológico de EE. UU., presenta un marco con recomendaciones para los legisladores. Propone centrar las salvaguardas en los modelos más capaces, que podrían presentar riesgos catastróficos; exigir a los desarrolladores de frontera programas de gestión de riesgos y divulgación pública sobre sus modelos y sobre esos programas; apoyar normas técnicas; exigir evaluaciones independientes de sus prácticas de seguridad; establecer una supervisión del gobierno «clara y proporcionada»; y definir procesos previsibles para el acceso responsable a capacidades de frontera. Es una propuesta de la industria, no un proyecto de ley.",
+          "nodes": [],
+          "sources": [
+            { "label": "ITI, «ITI Outlines New Federal Frontier AI Safety Framework» (7-dic-2026)", "url": "https://www.itic.org/article/iti-outlines-new-federal-frontier-ai-safety-framework/" }
           ],
           "confidence": "verified"
         },
@@ -47,6 +111,16 @@
             { "label": "Declaración conjunta sobre la transición a la criptografía poscuántica (OpenAI, 2-dic-2026)", "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/" }
           ],
           "confidence": "verified"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Tres diputados de EE. UU. hacen circular un borrador de ley de seguridad de la IA de frontera",
+          "body": "Los representantes Don Beyer y Sara Jacobs (demócratas) y Celeste Maloy (republicana) hacen circular el borrador de la «SAFE AI Act» (Safe and Accountable Federal Evaluations of Artificial Intelligence). Crearía marcos de seguridad y obligaciones de divulgación para las empresas, exigiría una evaluación independiente de los modelos de frontera con supervisión del gobierno y establecería mecanismos de cumplimiento para quien no mitigue riesgos conocidos. Los requisitos mínimos los redactaría el Center for AI Standards and Innovation del NIST con otras agencias federales. Es un borrador sin presentar formalmente: prevén introducirlo en la próxima legislatura, y no desplazaría las leyes estatales o locales pertinentes.",
+          "nodes": ["us-aisi"],
+          "sources": [
+            { "label": "Nextgov/FCW, «Bipartisan House proposal looks to create frontier AI safety requirements» (4-dic-2026)", "url": "https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/" }
+          ],
+          "confidence": "unverified"
         }
       ]
     },
@@ -56,6 +130,16 @@
       "title": "Septiembre a noviembre de 2026",
       "intro": "Qué ha pasado en el mundo de la AGI y la superinteligencia entre septiembre y noviembre de 2026: demandas contra los laboratorios, leyes, nuevos institutos y evaluaciones externas. Recopilado en la investigación del mapa del 22 de noviembre de 2026.",
       "items": [
+        {
+          "date": "2026-11-30",
+          "title": "OpenAI propone límites compartidos a la superinteligencia",
+          "body": "Sam Altman, Greg Brockman y OpenAI publican un texto en el que piden que haya límites que evolucionen a cuánto puede superar la superinteligencia a las personas, y que avanzar más allá de umbrales de capacidad sucesivos exija demostrar que existen salvaguardas suficientes. Proponen que, pasado el primer umbral, el criterio se centre en la monitorizabilidad del comportamiento de un modelo, y señalan la perplejidad como la base más prometedora para medidas comunes entre laboratorios; la empresa dice que publicará la suya con el tiempo. Afirman que preferirían no construir nunca superinteligencia a hacerlo cediendo el control humano, y que todo laboratorio de frontera debería estar dispuesto a asumir ese compromiso. Es una propuesta para el conjunto de la industria: no da cifras y no describe una verificación externa.",
+          "nodes": ["openai"],
+          "sources": [
+            { "label": "OpenAI, «People must remain in control of the future» (30-nov-2026)", "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/" }
+          ],
+          "confidence": "verified"
+        },
         {
           "date": "2026-11-30",
           "title": "Anthropic aplaza al menos seis semanas el entrenamiento de su próximo modelo",

@@ -2,6 +2,30 @@
   "_comment": "Notas de versión para changelog.html: qué ha cambiado en el mapa, contado para quien lo usa. Lenguaje llano, sin ids ni jerga de datos. El registro técnico completo (fuentes, verificaciones, descartes) sigue en CHANGELOG.md. 'nodes' son ids reales de data.json. Del más reciente al más antiguo.",
   "releases": [
     {
+      "date": "2026-12-21",
+      "title": "Las novedades de diciembre en Noticias",
+      "summary": "Noticias suma ocho novedades de finales de noviembre y de diciembre: propuestas de OpenAI y Anthropic, la demanda de cuatro estados y los primeros textos de ley sobre seguridad de la IA de frontera.",
+      "sections": [
+        {
+          "kind": "updated",
+          "items": [
+            {
+              "text": "OpenAI propone límites compartidos a la superinteligencia y dice que no persigue la automejora recursiva total. Anthropic sube a «incierto» su valoración del riesgo de investigación en IA automatizada y propone que la ley obligue a alojar evaluadores independientes dentro de las empresas.",
+              "nodes": ["openai", "anthropic", "anthropic-rsp"]
+            },
+            {
+              "text": "Cuatro estados de EE. UU. demandan a nueve empresas de IA para exigir supervisión independiente. Es una noticia sin verificar, porque se apoya en la prensa y no en el texto de la demanda.",
+              "nodes": ["anthropic", "openai"]
+            },
+            {
+              "text": "DeepSeek publica una política de riesgos para sus modelos de pesos abiertos y la retira de su web pocos días después. También sin verificar. Y entran dos propuestas de ley en EE. UU.: el marco de la patronal ITI y un borrador de ley en la Cámara de Representantes.",
+              "nodes": ["deepseek", "us-aisi"]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "title": "Un informe sobre cómo podría salir mal la IA",
       "summary": "Entra en el mapa la revisión sistemática que ordena en ocho familias los escenarios de catástrofe existencial por IA.",

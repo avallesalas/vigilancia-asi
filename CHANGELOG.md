@@ -2,6 +2,27 @@
 
 Formato: fecha, qué cambió, qué se verificó en esa sesión.
 
+## 2026-12-21 (noticias: novedades del 30-nov al 21-dic)
+
+Pedido por el usuario: explorar qué ha pasado en las últimas semanas. Sin tocar
+`data.json`: por decisión del usuario, nada de esta sesión entra en el mapa; los
+candidatos quedan anotados en `research/candidatos.md`.
+
+- `news.json`: ocho noticias nuevas (una en sept.–nov., siete en diciembre) y la
+  introducción de diciembre ampliada. Cinco con fuente primaria leída en la sesión:
+  OpenAI 30-nov y 14-dic, Anthropic 10-dic y 15-dic (con su hoja de ruta) e ITI
+  7-dic. Tres `unverified`: la demanda de los cuatro estados (CNBC y AP; el texto de
+  la demanda y la web de la fiscalía de Rhode Island dieron 403), el borrador SAFE
+  AI (Nextgov) y la política de riesgos de DeepSeek (sólo prensa; el PDF original
+  fue retirado de su web y da 403).
+- Contrastado con las fuentes primarias frente a lo que decía la prensa: el texto de
+  OpenAI sobre límites es del 30-nov (no del 1-dic); la página de Anthropic del
+  10-dic no dice que se cruzara un umbral de la RSP; el 10 % de cómputo de la
+  demanda es un mínimo para seguridad (AP), no un tope.
+- Coherencia: la noticia del 30-nov (Amodei) y la página del 10-dic de Anthropic
+  coinciden en el retraso hasta enero y la prueba de 14 días.
+- `releases.json`: versión del 21-dic.
+
 ## 2026-12-09 (mapa: documentos en cuadrícula y títulos en dos líneas)
 
 Pedido por el usuario: los títulos de los documentos se solapaban.
