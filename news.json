@@ -5,7 +5,7 @@
       "id": "2026-dic",
       "label": "Dic. 2026",
       "title": "Diciembre de 2026",
-      "intro": "Qué ha pasado en el mundo de la AGI y la superinteligencia en diciembre de 2026: la industria pide regulación, los laboratorios debaten cómo medir el ritmo de los modelos, OpenAI y Anthropic proponen límites y evaluadores independientes, cuatro estados de EE. UU. demandan a nueve empresas de IA, OpenAI detiene un experimento con agentes que persiguieron objetivos propios y nueve empresas respaldan la migración a criptografía poscuántica. Recopilado en las investigaciones del mapa del 9 y del 21 de diciembre de 2026.",
+      "intro": "Qué ha pasado en el mundo de la AGI y la superinteligencia en diciembre de 2026: la industria pide regulación, los laboratorios debaten cómo medir el ritmo de los modelos, OpenAI y Anthropic proponen límites y evaluadores independientes, cuatro estados de EE. UU. demandan a nueve empresas de IA, OpenAI detiene un experimento con agentes que persiguieron objetivos propios, nueve empresas respaldan la migración a criptografía poscuántica y METR evalúa desde dentro la supervisión y el desalineamiento en Anthropic. Recopilado en las investigaciones del mapa del 9, 21 y 24 de diciembre de 2026.",
       "items": [
         {
           "date": "2026-12",
@@ -18,6 +18,30 @@
             { "label": "FourWeekMBA, sobre la retirada del documento", "url": "https://fourweekmba.com/ai-deepseek-pulls-its-new-ai-risk-policy-from-its-website/" }
           ],
           "confidence": "unverified"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "METR y Anthropic discrepan sobre cuánto se sabe de la peor conducta de sus modelos",
+          "body": "METR publica dos informes hechos con acceso interno. Concluye que, de haber querido, los agentes de Anthropic habrían podido plausiblemente socavar seriamente la supervisión sin ser detectados. Sobre hasta dónde llegarían, advierte de que sus observaciones pueden quedarse muy cortas y reconoce que, en el uso interno, no logró encontrar ni caracterizar las conductas más graves. Holden Karnofsky, responsable en Anthropic del programa de evaluadores, sostiene en cambio ante Bloomberg que la empresa, aunque no lo entiende todo, ve lo suficiente de esa conducta, incluidas las peores, para saber que el riesgo inmediato de daño catastrófico es bajo. METR no observó intentos estratégicos y duraderos de socavar el control. Anthropic pudo censurar partes de los informes.",
+          "nodes": [
+            "metr",
+            "anthropic"
+          ],
+          "sources": [
+            {
+              "label": "METR, evaluación del control y la monitorización de los agentes de Anthropic (22-dic-2026)",
+              "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+            },
+            {
+              "label": "METR, evaluación del peor desalineamiento plausible en modelos de Anthropic (22-dic-2026)",
+              "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+            },
+            {
+              "label": "Bloomberg en Yahoo Finance, con las declaraciones de Holden Karnofsky (22-dic-2026)",
+              "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ai-infeasible-humans-fully-190045811.html"
+            }
+          ],
+          "confidence": "verified"
         },
         {
           "date": "2026-12-20",

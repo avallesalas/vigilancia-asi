@@ -63,7 +63,8 @@ blockquote p:last-child{margin-bottom:0;}
 .asi-back-footer{margin-top:8px;padding-top:24px;border-top:1px solid var(--borde);}
 
 @media (max-width: 900px){
-  .asi-body{flex-direction:column;gap:0;padding:32px 16px 64px;}
+  .asi-body{flex-direction:column;align-items:stretch;gap:0;padding:32px 16px 64px;}
+  .back-mobile,.asi-toc-mobile{align-self:flex-start;}
   .asi-toc{display:none;}
   .back-mobile{display:inline-block;margin-bottom:16px;color:var(--text);font-size:14px;font-weight:700;text-decoration:none;}
   .back-mobile:hover{color:var(--sec);}

@@ -2,6 +2,27 @@
 
 Formato: fecha, qué cambió, qué se verificó en esa sesión.
 
+## 2026-12-24 (evaluaciones de METR sobre Anthropic)
+
+Pedido por el usuario y aprobado antes de escribir.
+
+- `data.json`: la arista METR → Anthropic suma las dos evaluaciones del 22-dic
+  (control de agentes y peor desalineamiento plausible). Cambian `label`, `desc`
+  y `source_ref`. Sin nodos nuevos.
+- `news.json`: noticia del 22-dic con la discrepancia entre METR y Holden
+  Karnofsky; introducción de diciembre ampliada. `releases.json`: versión 24-dic.
+- Verificación: los dos informes leídos enteros en sus PDF
+  (metr.org/anthropic-control-assessment-dec-2026.pdf y
+  metr.org/anthropic-alignment-assessment-dec-2026.pdf). Declaraciones de
+  Karnofsky leídas en el artículo de Bloomberg (Yahoo Finance y Business
+  Standard, la misma pieza). No se encontró comunicado oficial de Anthropic.
+- `assets/style.css`: en móvil el botón de tema tapaba el título de la barra
+  superior (Noticias, Novedades y ASI); la barra le reserva sitio y el título
+  pasa a dos líneas.
+- `assets/asi.css`: en móvil, la columna de Novedades se salía de la pantalla
+  (478 px en 375 px); ahora ocupa el ancho disponible.
+- `assets/pages.css`: las etiquetas de nodo con nombres largos parten línea.
+
 ## 2026-12-21 (vista previa al compartir en LinkedIn)
 
 Las cuatro páginas no tenían etiquetas Open Graph, así que LinkedIn no podía

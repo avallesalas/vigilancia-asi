@@ -2,6 +2,34 @@
   "_comment": "Notas de versión para changelog.html: qué ha cambiado en el mapa, contado para quien lo usa. Lenguaje llano, sin ids ni jerga de datos. El registro técnico completo (fuentes, verificaciones, descartes) sigue en CHANGELOG.md. 'nodes' son ids reales de data.json. Del más reciente al más antiguo.",
   "releases": [
     {
+      "date": "2026-12-24",
+      "title": "METR examina Anthropic desde dentro",
+      "summary": "El mapa recoge las dos evaluaciones que METR publicó el 22 de diciembre sobre Anthropic, y la discrepancia entre ambos sobre cuánto se sabe de la peor conducta de sus modelos.",
+      "sections": [
+        {
+          "kind": "updated",
+          "items": [
+            {
+              "text": "La relación entre METR y Anthropic incluye ahora las evaluaciones de diciembre sobre control de agentes y desalineamiento. Noticias cuenta sus conclusiones y la respuesta de un responsable de Anthropic a la prensa.",
+              "nodes": [
+                "metr",
+                "anthropic"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "improved",
+          "items": [
+            {
+              "text": "En el móvil, el botón de tema ya no tapa el título en Noticias, Novedades y la página sobre la ASI, y el texto de Novedades ya no se sale de la pantalla.",
+              "nodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "title": "Las novedades de diciembre en Noticias",
       "summary": "Noticias suma nueve novedades de finales de noviembre y de diciembre: propuestas de OpenAI y Anthropic, un experimento interno de OpenAI con agentes que persiguieron objetivos propios, la demanda de cuatro estados y los primeros textos de ley sobre seguridad de la IA de frontera.",

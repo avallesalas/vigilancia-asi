@@ -1728,10 +1728,10 @@
       "source": "metr",
       "target": "anthropic",
       "type": "eval",
-      "label": "revisión externa: sabotaje (mar. 2026) y aceleración de la I+D (nov. 2026)",
-      "desc": "METR revisó el informe de riesgo de sabotaje de Anthropic para Claude Opus 4.6 (marzo de 2026), evaluando la solidez de su análisis y de sus conclusiones — no es una evaluación de capacidades independiente desde cero, sino una revisión externa del propio informe de Anthropic. En noviembre de 2026 METR publicó una evaluación con amplio acceso interno (agosto-octubre de 2026, sin acceso a modelos no públicos): estima que el ritmo de mejora de capacidades de Anthropic se ha acelerado 1,9 veces (intervalo del 95%: 1,5-2,8) desde octubre de 2025, atribuye en torno al 80% de esa aceleración al uso de IA en la propia investigación y descarta que se deba a más cómputo de entrenamiento. Anthropic censuró en la versión pública la mayoría de las pruebas que METR consideraba más informativas.",
+      "label": "revisión externa: sabotaje, aceleración de la I+D, control y desalineamiento (2026)",
+      "desc": "METR revisó el informe de riesgo de sabotaje de Anthropic para Claude Opus 4.6 (marzo de 2026), evaluando la solidez de su análisis y de sus conclusiones — no es una evaluación de capacidades independiente desde cero, sino una revisión externa del propio informe de Anthropic. En noviembre de 2026 METR publicó una evaluación con amplio acceso interno (agosto-octubre de 2026, sin acceso a modelos no públicos): estima que el ritmo de mejora de capacidades de Anthropic se ha acelerado 1,9 veces (intervalo del 95%: 1,5-2,8) desde octubre de 2025, atribuye en torno al 80% de esa aceleración al uso de IA en la propia investigación y descarta que se deba a más cómputo de entrenamiento. Anthropic censuró en la versión pública la mayoría de las pruebas que METR consideraba más informativas. En diciembre de 2026 publicó dos evaluaciones más. Sobre control, concluye que es plausible que los agentes internos, de haber querido, hubieran podido socavar seriamente la supervisión sin ser detectados. Sobre desalineamiento, advierte de que sus observaciones pueden quedarse muy cortas y cuestiona la precisión con que Anthropic dice explicar la conducta de sus modelos. No observó intentos estratégicos de socavar el control, y Anthropic es en general más escéptica sobre sus conclusiones.",
       "confidence": "verified",
-      "source_ref": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+      "source_ref": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
     },
     {
       "source": "metr",

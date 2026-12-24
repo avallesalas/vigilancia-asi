@@ -48,7 +48,7 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);fon
 .wrap{max-width:1520px;margin:0 auto;padding:32px 16px 64px;}
 
 /* ---- barra de marca (páginas de contenido) y hero (mapa) ---- */
-.site-bar{background:var(--azul-oscuro);padding:16px 24px;}
+.site-bar{background:var(--azul-oscuro);padding:16px 144px 16px 24px;min-height:58px;}
 .site-bar a{color:var(--blanco);font-family:var(--font);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;text-decoration:none;}
 .site-bar a:hover{color:var(--amarillo);}
 .hero{position:relative;overflow:hidden;background:var(--azul-oscuro);color:var(--blanco);padding:64px 16px 48px;}
