@@ -10,6 +10,18 @@
           "kind": "updated",
           "items": [
             {
+              "text": "La ficha de METR explica que ya evalúa también desde dentro de los laboratorios.",
+              "nodes": [
+                "metr"
+              ]
+            },
+            {
+              "text": "Noticias suma dos textos de Anthropic del 21 de diciembre: su prueba de esperar 14 días antes de usar un modelo nuevo para mejorar capacidades, y la explicación de cómo alinea a Claude junto a la nueva constitución.",
+              "nodes": [
+                "anthropic"
+              ]
+            },
+            {
               "text": "La relación entre METR y Anthropic incluye ahora las evaluaciones de diciembre sobre control de agentes y desalineamiento. Noticias cuenta sus conclusiones y la respuesta de un responsable de Anthropic a la prensa.",
               "nodes": [
                 "metr",

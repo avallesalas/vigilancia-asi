@@ -2,6 +2,20 @@
 
 Formato: fecha, qué cambió, qué se verificó en esa sesión.
 
+## 2026-12-24 (noticias de Anthropic del 21-dic)
+
+Aprobado por el usuario. Dos noticias en `news.json`; nada al mapa. Leídos
+enteros los anuncios del límite de velocidad, de alineamiento (con sus dos
+informes técnicos) y de la constitución, y la constitución v2. No se comparó la
+v2 con la v1: los cambios entre ambas son los que describe Anthropic.
+
+## 2026-12-24 (ficha de METR)
+
+Pedido por el usuario. Se actualiza la `desc` del nodo `metr`, que sólo hablaba
+de evaluaciones antes del despliegue. Verificado contra metr.org/about (sin ánimo
+de lucro, pérdida de control) y los informes del 22-dic (acceso interno).
+`last_checked` al día.
+
 ## 2026-12-24 (evaluaciones de METR sobre Anthropic)
 
 Pedido por el usuario y aprobado antes de escribir.

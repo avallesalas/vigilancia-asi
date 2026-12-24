@@ -109,11 +109,11 @@
       "type": "research",
       "panel": "usa",
       "country": "EE. UU.",
-      "desc": "Evalúa capacidades peligrosas de modelos frontera (autonomía, ciberseguridad, riesgo CBRN) antes de su despliegue público. Se independizó en diciembre de 2023 como spin-off de ARC Evals (Alignment Research Center).",
+      "desc": "Organización sin ánimo de lucro que estudia si los desarrolladores de IA van camino de perder el control de sus agentes: mide las capacidades de los modelos frontera y los evalúa, también desde dentro de los laboratorios, con acceso a sus sistemas internos. Se independizó en diciembre de 2023 como spin-off de ARC Evals (Alignment Research Center).",
       "url": "https://metr.org",
       "confidence": "verified",
       "source": "https://metr.org/blog/2023-12-04-metr-announcement/",
-      "last_checked": "2026-09-13"
+      "last_checked": "2026-12-24"
     },
     {
       "founded": "2021-06",
