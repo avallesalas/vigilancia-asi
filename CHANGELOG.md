@@ -2,6 +2,16 @@
 
 Formato: fecha, qué cambió, qué se verificó en esa sesión.
 
+## 2026-12-24 (autonomía de los agentes en la noticia de METR)
+
+Pedido por el usuario. Se amplía la noticia del 22-dic con cifras de los dos
+informes: indicaciones de personas (<3 % a finales de octubre, ~15 % a principios
+de julio; >45 % del tablón), monitorización en noviembre (15-25 M de acciones
+marcadas, 900-1.500 transcripciones revisadas) y que METR no miró el código de
+sus agentes. La frase sobre objetivos y supervisión es un resumen propio.
+Se añaden los más de 100 millones de palabras de los agentes de METR y los
+límites de su revisión interna. Es sobre METR, no sobre Anthropic.
+
 ## 2026-12-24 (noticias de Anthropic del 21-dic)
 
 Aprobado por el usuario. Dos noticias en `news.json`; nada al mapa. Leídos
