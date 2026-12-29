@@ -20,6 +20,11 @@
 .news-item{padding:24px;margin:0 0 16px;background:var(--card);border:1px solid var(--borde);border-radius:4px;scroll-margin-top:32px;}
 .news-head{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:8px;}
 .news-date{font-size:13px;font-weight:700;color:var(--sec);}
+.asi-content a.news-share{position:relative;margin:-12px -12px -12px auto;min-width:44px;height:44px;padding:0 13px;display:inline-flex;align-items:center;justify-content:center;color:var(--sec);font-size:13px;font-weight:700;text-decoration:none;border-radius:4px;}
+.asi-content a.news-share:hover{color:var(--text);background:var(--hover);}
+.news-share svg{flex:none;}
+/* flotante, para que el aviso no mueva el titular en pantallas estrechas */
+.share-msg:not(:empty){position:absolute;right:100%;top:50%;transform:translateY(-50%);white-space:nowrap;color:var(--text);background:var(--hover);border-radius:4px;padding:4px 8px;}
 .asi-content .news-item h3{margin:0 0 16px;font-size:20px;line-height:1.25;}
 .asi-content .news-item p{font-size:16px;line-height:1.6;margin:0 0 16px;}
 .news-nodes{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;}

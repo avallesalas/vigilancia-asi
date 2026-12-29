@@ -2,6 +2,12 @@
 
 Formato: fecha, qué cambió, qué se verificó en esa sesión.
 
+## 2026-12-29 (compartir cada noticia)
+
+Pedido por el usuario. Icono de compartir en cada noticia de `noticias.html`, con
+su enlace propio (periodo + ancla): en pantallas táctiles abre el menú de compartir
+del sistema y en el resto copia el enlace. Sin datos nuevos.
+
 ## 2026-12-29 (enlace propio por noticia)
 
 Pedido por el usuario para la newsletter. Cada noticia de `news.json` lleva un `id`
