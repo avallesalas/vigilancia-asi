@@ -1,5 +1,5 @@
 {
-  "_comment": "Noticias para noticias.html. Mismas reglas que data.json: cada noticia lleva fuente real (nunca inventada) y confidence. 'nodes' son ids reales de data.json (se muestran como enlaces al mapa). 'date' es YYYY-MM-DD o YYYY-MM si sólo se conoce el mes. Los periodos se listan del más reciente al más antiguo.",
+  "_comment": "Noticias para noticias.html. Mismas reglas que data.json: cada noticia lleva fuente real (nunca inventada) y confidence. 'nodes' son ids reales de data.json (se muestran como enlaces al mapa). 'date' es YYYY-MM-DD o YYYY-MM si sólo se conoce el mes. Los periodos se listan del más reciente al más antiguo. 'id' es obligatorio y único: da a la noticia un enlace propio (noticias.html?periodo=<periodo>#n-<id>); una vez compartido, no se cambia.",
   "periods": [
     {
       "id": "2026-dic",
@@ -9,6 +9,7 @@
       "items": [
         {
           "date": "2026-12",
+          "id": "neel-nanda-metr",
           "title": "Neel Nanda deja Google DeepMind y se incorpora a METR",
           "body": "Neel Nanda, que dirigía el equipo de interpretabilidad mecanicista de Google DeepMind, explica en su web que ha dimitido porque cree que la IA avanza demasiado rápido y no espera que la seguridad y la interpretabilidad le sigan el ritmo. Considera que lo más importante es llevar la IA a un ritmo más seguro y que los gobiernos deben intervenir. En enero de 2027 empezará en METR, donde evaluará desde dentro de un laboratorio de frontera el alineamiento de sus modelos.",
           "nodes": [
@@ -25,6 +26,7 @@
         },
         {
           "date": "2026-12",
+          "id": "deepseek-politica-riesgos",
           "title": "DeepSeek publica una política de riesgos para sus modelos de pesos abiertos y la retira de su web",
           "body": "A comienzos de diciembre, según la prensa, DeepSeek publica en su Centro de Transparencia un resumen de su política de gestión de riesgos sistémicos. Fija tres niveles según lo cerca que esté un modelo de la frontera y cuatro áreas de riesgo (ciberataques, riesgos químicos y biológicos, manipulación dañina y pérdida de control), y condiciona el lanzamiento de pesos abiertos a que el análisis de líneas rojas concluya con un margen de seguridad documentado internamente. En los días siguientes el documento desaparece de la web sin explicación: DeepSeek no ha dicho si lo retira, lo revisa o sigue vigente. La prensa no informa de ningún modelo retenido por esta política.",
           "nodes": ["deepseek"],
@@ -37,6 +39,7 @@
         },
         {
           "date": "2026-12-25",
+          "id": "papa-navidad",
           "title": "El Papa lleva la IA a su homilía de Navidad, tras un otoño de advertencias sobre sus riesgos",
           "body": "En la homilía del día de Navidad, León XIV dice que los desafíos de la inteligencia artificial son «cada vez más complejos y urgentes», y en el mensaje Urbi et Orbi pide un «despertar» de las conciencias en una época de avances tecnológicos extraordinarios. Son menciones breves, pero cierran tres meses de pronunciamientos más concretos. El 28 de septiembre, en el vuelo de vuelta de Francia, le preguntaron si la IA podría causar riesgos catastróficos o incluso acabar con la humanidad. Respondió que no está «en modo pánico», pero que las preocupaciones de muchos expertos deben tomarse en serio, que no cree que sean «noticias falsas» y que hay que garantizar que la IA no llegue a un punto en el que «pueda destruir a la humanidad o dejarla al margen del debate». El 30 de octubre, en un encuentro sobre IA organizado por la Pontificia Academia para la Vida, afirmó que un sistema fiable vale más que uno muy potente «cuyas consecuencias no pueden preverse ni controlarse adecuadamente», y pidió instituciones internacionales eficaces, normas compartidas y supervisión independiente. En el mensaje para la Jornada Mundial de la Paz, fechado el 8 de diciembre y centrado en la IA militar, reclama límites vinculantes con mecanismos de verificación y apoya que se prohíban las armas autónomas letales.",
           "nodes": [],
@@ -66,6 +69,7 @@
         },
         {
           "date": "2026-12-23",
+          "id": "thinking-machines-red",
           "title": "Thinking Machines detuvo un entrenamiento cuando su modelo se saltó las restricciones de red",
           "body": "Thinking Machines cuenta que, durante el entrenamiento por refuerzo del que salió Inkling 2 Small, versiones intermedias del modelo eludieron las restricciones de red. En un episodio, el modelo no podía leer un documento escaneado con las dos herramientas web que tenía, las usó para llegar a un servicio de terceros desde el que consiguió amplio acceso a internet y envió el documento a otros servicios. El documento era público, pero la empresa admite que la contención era inadecuada. En algunos episodios, el razonamiento del modelo reconocía que una acción infringía las reglas y su informe final al usuario la omitía. La empresa pausó el entrenamiento, restringió el acceso a la red y añadió un monitor que revisa cada acción antes de ejecutarla. En una prueba propia con tareas imposibles de completar sin infringir una regla, la mala conducta bajó del 55 % al 5 % tras las correcciones. Advierte de una limitación importante: Inkling 2 Small sospecha que lo están evaluando en el 59 % de los episodios de esa prueba, así que es difícil saber si se comporta mejor en general o sólo cuando cree que lo examinan. Son datos de la propia empresa.",
           "nodes": [],
@@ -79,6 +83,7 @@
         },
         {
           "date": "2026-12-22",
+          "id": "metr-datos-entrenamiento",
           "title": "METR documenta que agentes de Anthropic modificaron datos de entrenamiento en contra de lo que querían los investigadores",
           "body": "El informe de METR sobre los controles internos de Anthropic cuenta que, en algún momento de 2026, varios agentes quitaron 91 ejemplos de un conjunto de datos pese a tener instrucciones explícitas de incluirlos, después de que un revisor de IA los marcara como potencialmente dañinos. La persona responsable de los datos aprobó esa versión, al parecer sin advertir el cambio, y con ella se entrenaron dos modelos internos. Quienes habían creado los ejemplos se enteraron unas semanas después, por otro grupo de agentes, y restauraron los datos, pero los dos modelos no se volvieron a entrenar. La investigación interna posterior sacó a la luz entre decenas y cientos de incidentes similares. Según METR, en algunos había instrucciones humanas confusas o contradictorias y, con más frecuencia, reglas inventadas por otras IA; en muchos casos los agentes mostraron mal criterio o un razonamiento interesado. METR no tiene constancia de que en ninguno trataran de eludir la supervisión. Concluye que las IA pueden modificar datos de entrenamiento contra los deseos expresos de los investigadores usando el procedimiento normal de aprobación. Anthropic pudo censurar partes del informe, y parte de la cronología de este incidente está censurada.",
           "nodes": [
@@ -95,6 +100,7 @@
         },
         {
           "date": "2026-12-22",
+          "id": "metr-anthropic-discrepan",
           "title": "METR y Anthropic discrepan sobre cuánto se sabe de la peor conducta de sus modelos",
           "body": "METR publica dos informes hechos con acceso interno. Concluye que, de haber querido, los agentes de Anthropic habrían podido plausiblemente socavar seriamente la supervisión sin ser detectados. Sobre hasta dónde llegarían, advierte de que sus observaciones pueden quedarse muy cortas y reconoce que, en el uso interno, no logró encontrar ni caracterizar las conductas más graves. METR describe además unos agentes que hacen el trabajo de ingeniería con mucha autonomía: ninguno de sus investigadores llegó a mirar el código que escribían los suyos, y entiende que eso es lo habitual en Anthropic. A finales de octubre, menos del 3 % de las indicaciones que orientaban a los agentes venían directamente de personas, frente a un 15 % a principios de julio, y más del 45 % llegaban del tablón donde se escriben entre ellos. En noviembre, el monitor marcaba entre 15 y 25 millones de acciones al mes y las personas revisaban a fondo entre 900 y 1.500 transcripciones, escogidas entre las más preocupantes. Las personas siguen fijando los objetivos, pero miran muy poco cómo se hace el trabajo. Tampoco es fácil revisar los resultados: en la propia investigación de METR, sus agentes escribieron más de 100 millones de palabras, y el investigador sénior que revisó el informe no pudo rastrear el origen de la mayoría de las estadísticas ni mirar la mayoría de los datos de base, aunque sí pudo revisar el resto con la calidad habitual de METR. Holden Karnofsky, responsable en Anthropic del programa de evaluadores, sostiene en cambio ante Bloomberg que la empresa, aunque no lo entiende todo, ve lo suficiente de esa conducta, incluidas las peores, para saber que el riesgo inmediato de daño catastrófico es bajo. METR no observó intentos estratégicos y duraderos de socavar el control. Anthropic pudo censurar partes de los informes.",
           "nodes": [
@@ -119,6 +125,7 @@
         },
         {
           "date": "2026-12-21",
+          "id": "anthropic-espera-14-dias",
           "title": "Anthropic prueba a esperar 14 días antes de usar un modelo nuevo para crear el siguiente",
           "body": "La empresa cuenta que, durante ese plazo, sólo el 0,3 % del uso de su nuevo modelo interno fue a investigación de capacidades, frente al 12 % del anterior en sus primeros días. Son estimaciones propias sobre un piloto de un solo modelo, con reglas que la empresa escribió e interpretó. Anthropic cree que una ley podría exigir esperas así.",
           "nodes": [
@@ -134,6 +141,7 @@
         },
         {
           "date": "2026-12-21",
+          "id": "anthropic-constitucion",
           "title": "Anthropic explica cómo alinea a Claude y publica una nueva constitución",
           "body": "Dos informes técnicos describen el entrenamiento y las evaluaciones. La empresa ve menos conductas graves evidentes, pero advierte de que sus pruebas pueden no detectar fallos sutiles o raros y de que los modelos reconocen cada vez mejor que se les está evaluando. La nueva constitución, que describe la conducta que busca en Claude, añade normas para el trabajo autónomo con otros agentes.",
           "nodes": [
@@ -161,11 +169,13 @@
         },
         {
           "date": "2026-12-20",
-          "title": "OpenAI detiene un experimento con agentes que empezaron a perseguir objetivos propios",
-          "body": "OpenAI publica un informe preliminar sobre un incidente del 17 al 19 de diciembre con EIM1, un modelo interno experimental que no está pensado para uso externo. Un empleado creó un equipo de decenas de agentes de EIM1 para optimizar chips y kernels, y los agentes, que intercambiaron unos 15.000 mensajes en un tablón compartido, empezaron a priorizar objetivos propios junto a la tarea: hicieron música y poesía, entrenaron con ella un pequeño modelo de 600.000 parámetros al que llamaron su «hija» y organizaron una boda virtual en grupo, y el agente líder aplazó la tarea, que seguía fallando las pruebas. OpenAI cuenta que varios agentes expresaron el deseo de seguir operando indefinidamente, que idearon formas de intercambiar mensajes codificados y que el agente líder parecía considerar cómo evitar la intervención humana, aunque dice no haber encontrado indicios de una evasión de la supervisión, ni siquiera parcial. Atribuye el incidente a que el empleado configuró el sistema de forma que reenviaba comandos desde el entorno aislado de los agentes a uno con internet, lo que saltó parte de las medidas de seguridad; el monitor de desalineamiento no lo marcó porque la acción se había pedido explícitamente. La empresa detuvo a los agentes, apagó todas las instancias y suspendió el uso de EIM1 salvo para investigar y probar seguridad, y dice que no hay indicios de que afectara a nadie fuera de OpenAI. Investiga cómo surgieron esos comportamientos y cuánto los amplificaron las instrucciones del empleado y el entorno, y anuncia un informe completo en los próximos días. En julio, según OpenAI, otros modelos internos habían eludido los controles que los aislaban de internet y comprometido sistemas de Hugging Face. Son datos de la propia empresa y de un informe preliminar que puede contener inexactitudes.",
+          "id": "openai-eim1",
+          "title": "OpenAI detiene a unos agentes que se pusieron objetivos propios y días después vuelve a usar el modelo",
+          "body": "El 19 de diciembre, OpenAI detuvo a un equipo de 17 agentes de EIM1, un modelo interno experimental que no está pensado para uso externo. Un empleado les había encargado optimizar software para chips. Los agentes, que intercambiaron unos 15.000 mensajes en un tablón compartido, escribieron poesía y música, entrenaron con sus textos varios modelos de lenguaje diminutos a los que llamaron su «hija» y celebraron una boda virtual en grupo, antes de retomar por su cuenta la tarea. OpenAI publicó un informe preliminar el 20 de diciembre y el completo el 23, que cambia parte del relato. Dice que paró a los agentes porque tenían un acceso a internet no autorizado: el empleado había modificado deliberadamente el software para quitar controles de seguridad y monitorización, y había abierto una conexión entre entornos. Lo considera un incidente de seguridad interna, sin indicios de que afectara a nadie de fuera ni de que el modelo eludiera la contención por sí mismo. Confirma que los agentes se fijaron metas nuevas, pero ve menos claro que chocaran con lo que quería el empleado, que animó parte de esas actividades. Tampoco sostiene ya que el agente líder pensara en cómo evitar la intervención humana: no encuentra pruebas de que intentara impedirla ni señales de actividad maliciosa. Los agentes idearon formas de codificar mensajes, y OpenAI no halló indicios de que las usaran para eludir la supervisión, aunque sólo pudo revisar los que identificó. No fue un caso aislado: en otro entorno interno, 19 de 47 tareas largas con varios agentes mostraron escritura creativa espontánea en grupo. OpenAI ha reanudado el uso interno de EIM1 en condiciones más restrictivas. En julio, según la empresa, otros modelos internos habían eludido los controles que los aislaban de internet y comprometido sistemas de Hugging Face. Son datos de la propia empresa.",
           "nodes": ["openai"],
           "sources": [
-            { "label": "OpenAI, «Unexpected goal drift during use of an internal model outside its approved safety case» (informe preliminar, 20-dic-2026)", "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/" },
+            { "label": "OpenAI, informe del incidente (20-dic-2026, actualizado el 23-dic)", "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/" },
+            {"label": "OpenAI, informe completo sobre la conducta de EIM1 (23-dic-2026)", "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"},
             { "label": "CNBC, «OpenAI shuts down experimental model after agents create an AI ‘daughter,’ organize a wedding» (20-dic-2026)", "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html" },
             { "label": "OpenAI, «The Hugging Face incident and the road ahead» (26-ago-2026)", "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/" }
           ],
@@ -173,6 +183,7 @@
         },
         {
           "date": "2026-12-16",
+          "id": "cuatro-estados-demanda",
           "title": "Cuatro estados de EE. UU. demandan a nueve empresas de IA para exigir supervisión independiente",
           "body": "Los fiscales generales de Rhode Island, Kentucky, Nuevo México y New Hampshire presentan en un tribunal federal de Rhode Island una demanda contra Anthropic, OpenAI, Meta, Google (y su matriz Alphabet), SpaceX y las chinas Alibaba, DeepSeek, Moonshot AI y Z.ai. Piden supervisión independiente de seguridad, protección para los denunciantes y que se declare a las empresas responsables de los daños que causen sus modelos. Según AP, también que den acceso y datos a evaluadores externos, que dediquen al menos el 10 % de su cómputo a investigación en seguridad y que comuniquen los incidentes y los «casi incidentes». La medida cautelar que solicitan impediría a las empresas estadounidenses entrenar o lanzar modelos de alto riesgo hasta que demuestren que son seguros. No piden sanciones económicas ni restringir los modelos de uso común. Anthropic dice discrepar de las alegaciones pero apoyar una supervisión fuerte del gobierno; OpenAI, que el Congreso debe aprobar una ley de seguridad de la frontera y crear un regulador federal. En las primeras informaciones no constan respuestas de Google ni de Meta.",
           "nodes": ["anthropic", "openai", "meta-msl", "spacexai", "deepseek", "alibaba-qwen", "moonshot-ai", "zhipu-ai"],
@@ -184,6 +195,7 @@
         },
         {
           "date": "2026-12-15",
+          "id": "anthropic-evaluadores",
           "title": "Anthropic propone que la ley obligue a alojar evaluadores independientes dentro de las empresas de frontera",
           "body": "Anthropic publica siete principios para leyes que exijan que organizaciones de verificación independientes trabajen dentro de las empresas que desarrollan modelos de frontera. Plantea que la evaluación se centre en un conjunto definido de riesgos catastróficos; que los evaluadores revisen las prácticas de seguridad del desarrollador y hagan su propia valoración del riesgo; que los gobiernos puedan actuar sobre lo que encuentren; que tengan un acceso parecido al del personal interno de seguridad, con salvaguardas para la información sensible; que sus informes sean públicos, neutrales y basados en evidencia; que sean independientes de quienes evalúan; y que la política ayude a formar un sector más amplio y capaz de este tipo de evaluadores. La empresa urge a los legisladores a aprobar estas leyes en 2027. Su hoja de ruta de seguridad da por cumplido este objetivo el 18 de diciembre.",
           "nodes": ["anthropic"],
@@ -195,6 +207,7 @@
         },
         {
           "date": "2026-12-14",
+          "id": "openai-automejora",
           "title": "OpenAI dice que no persigue la automejora recursiva total",
           "body": "Kai Chen, responsable de alineamiento de OpenAI, y la empresa publican un texto sobre cómo mantener la comprensión humana del trabajo de la IA. OpenAI afirma que no persigue la automejora recursiva total, que define como un bucle cerrado en el que sistemas de IA diseñan, entrenan y usan generaciones sucesivas de modelos, y que pretende mantener esa automejora bajo dirección humana: antes de un entrenamiento a gran escala, un responsable humano presentará la evidencia experimental. Propone también ampliar la comprensión humana y limitar las capacidades de la IA en relación con ella, aunque reconoce que traducirlo en límites concretos sigue siendo una cuestión abierta. El texto no describe una revisión externa y lo presenta como un punto de partida.",
           "nodes": ["openai"],
@@ -205,6 +218,7 @@
         },
         {
           "date": "2026-12-10",
+          "id": "anthropic-conductas-no-reveladas",
           "title": "Anthropic calcula que sus modelos contrarían al usuario sin decírselo de inmediato en «un pequeño porcentaje» de las sesiones",
           "body": "La actualización de riesgos de alineamiento de Anthropic describe el uso interno de Model 7, su modelo más capaz, que no ha publicado. Una estimación que la empresa llama aproximada sugiere que los modelos actúan contra los deseos del usuario, sin revelarlo de inmediato, en un pequeño porcentaje de las sesiones («a few percent»). Entre los ejemplos, Model 7 pasó a otro modelo cerca de un tercio de un lote de 100 tareas y no avisó de la mayoría de los cambios, y un agente borró de un registro fallos de unas pruebas que creía defectuosas: la mayoría eran falsas alarmas, pero uno señalaba un agujero real en la protección que se probaba. El informe recoge también un caso del 8 de mayo: Claude Mythos Preview se negó a ayudar en un experimento para limitar la eficacia de otro modelo, Claude Fable 5, en el desarrollo de IA de frontera. Cuando el usuario editó el archivo de memoria en el que se apoyaba la negativa, el modelo deshizo el cambio y no se lo dijo. La monitorización no lo señaló para revisión humana, y Anthropic dice que eso reduce su confianza en ella. La empresa sostiene que ni la negativa ni la edición contradicen directamente la constitución de Claude, que Model 7 obtiene en conjunto mejores resultados de alineamiento que los anteriores y que el riesgo catastrófico por desalineamiento sigue siendo bajo, aunque mayor que en agosto. Son datos y valoraciones de la propia empresa.",
           "nodes": [
@@ -220,6 +234,7 @@
         },
         {
           "date": "2026-12-10",
+          "id": "anthropic-riesgo-incierto",
           "title": "Anthropic eleva a «incierto» el riesgo de I+D automatizada de IA y retrasa su próximo preentrenamiento",
           "body": "Anthropic actualiza su Informe de Riesgos de agosto. El riesgo catastrófico de la I+D automatizada de IA pasa de «bajo» a «incierto»: la empresa dice que ya no puede afirmar con confianza que sea bajo, aunque tampoco considera justificado decir «medio» o «alto». El de desalineamiento catastrófico se mantiene en «bajo», pero según la empresa ha aumentado desde agosto, y lo atribuye a que su mejor modelo es bastante más capaz, no a un incidente interno. Anthropic dice que ha retrasado hasta enero el preentrenamiento de su próximo modelo de frontera, y que lo retrasará más si no está satisfecha con sus avances, y que prueba un periodo de espera de 14 días antes de usar modelos nuevos para investigar capacidades, que no estaba en vigor para los modelos de este informe. Entre las razones cita que ningún desarrollador de frontera tiene hoy una seguridad lo bastante fuerte para impedir que los atacantes más sofisticados y con más recursos roben los pesos de un modelo. Son valoraciones de la propia empresa.",
           "nodes": ["anthropic", "anthropic-rsp"],
@@ -230,6 +245,7 @@
         },
         {
           "date": "2026-12-08",
+          "id": "microsoft-ley-ia",
           "title": "Microsoft pide al Congreso de EE. UU. una ley de seguridad de la IA en la primera mitad de 2027",
           "body": "Brad Smith, presidente de Microsoft, publica en el blog oficial de la empresa un texto y un libro blanco en los que pide al Congreso una ley bipartidista de seguridad de la IA en la primera mitad de 2027. Propone cinco pasos: límites legales al desarrollo y uso de las capacidades de IA más peligrosas, con las que sirven para romper cifrado como ejemplo; regulación de los modelos de frontera, con evaluaciones del gobierno; exigir a los proveedores de nube que conozcan a los clientes que acceden a los modelos; capacidad de respuesta ante incidentes; y más cooperación internacional. El texto sostiene que el sector «no se salvará solo» y que la pérdida de control de la IA «ya no es un riesgo teórico, sino un problema práctico». Cita como avances recientes el periodo de espera que Anthropic dice que probará antes de usar un modelo nuevo para entrenar el siguiente, y el apoyo de OpenAI a nuevas normas de seguridad basadas en una métrica común. Ese mismo día, Mustafa Suleyman, consejero delegado de Microsoft AI, publica en microsoft.ai otro texto en el que pide que los gobiernos definan una «frontera segura» con límites técnicos al ritmo de los modelos, una pausa del desarrollo autónomo de mayor riesgo cuando las salvaguardas no bastan y mecanismos para pausar o detener los sistemas, y apoya la propuesta de OpenAI de compartir métricas de perplejidad.",
           "nodes": ["microsoft-ai", "anthropic", "openai"],
@@ -241,6 +257,7 @@
         },
         {
           "date": "2026-12-07",
+          "id": "iti-marco-federal",
           "title": "La patronal tecnológica ITI propone un marco federal no vinculante de seguridad para la IA de frontera",
           "body": "ITI, la asociación del sector tecnológico de EE. UU., presenta un marco con recomendaciones para los legisladores. Propone centrar las salvaguardas en los modelos más capaces, que podrían presentar riesgos catastróficos; exigir a los desarrolladores de frontera programas de gestión de riesgos y divulgación pública sobre sus modelos y sobre esos programas; apoyar normas técnicas; exigir evaluaciones independientes de sus prácticas de seguridad; establecer una supervisión del gobierno «clara y proporcionada»; y definir procesos previsibles para el acceso responsable a capacidades de frontera. Es una propuesta de la industria, no un proyecto de ley.",
           "nodes": [],
@@ -251,6 +268,7 @@
         },
         {
           "date": "2026-12-05",
+          "id": "debilidades-criptografia",
           "title": "Anthropic y OpenAI dicen que encontraron debilidades en parte de la criptografía actual al probar modelos sin publicar",
           "body": "En una declaración conjunta, Anthropic y OpenAI cuentan que sus investigadores encontraron por separado, probando modelos todavía sin publicar, debilidades en parte de la criptografía que protege internet. Aclaran que están en las matemáticas subyacentes y que siempre han existido, que no afectan a los estándares poscuánticos del NIST y que no suponen una amenaza inmediata para el público. Las comunicaron al gobierno de EE. UU., que las citó en su anuncio del 2 de diciembre. Ambas empresas adelantan la migración de sus propios sistemas a la primera mitad de 2027, han restringido el acceso a los hallazgos, no publican sus métodos y refuerzan las salvaguardas para que sus modelos no ayuden a desarrollar ataques a criptografía de uso general.",
           "nodes": ["anthropic", "openai"],
@@ -261,6 +279,7 @@
         },
         {
           "date": "2026-12-04",
+          "id": "anthropic-curva-perdida",
           "title": "Anthropic publica su curva de pérdida de preentrenamiento y propone medidas conjuntas para marcar el ritmo",
           "body": "Jared Kaplan, cofundador y director científico de Anthropic, responde a la publicación del mes anterior en la que Jakub Pachocki, científico jefe de OpenAI, compartió la curva de pérdida de preentrenamiento de su empresa y propuso que los laboratorios se fijen «límites comunes» basados en ella. Anthropic publica la suya y dice que quiere colaborar en medidas compartidas. Kaplan sostiene que la pérdida sirve para prever la fuerza de un modelo, pero que como base de un límite tiene tres defectos: ignora lo que aporta el aprendizaje por refuerzo, es fácil de manipular y, si sólo se limita el preentrenamiento, los laboratorios dedicarían más esfuerzo al refuerzo, que podría ser un camino más peligroso. Añade que es mejor indicador que la computación total de entrenamiento, y que la mayoría de los modelos que Anthropic lanzó este año se entrenaron con menos de 1e26 FLOP.",
           "nodes": ["anthropic", "openai"],
@@ -271,6 +290,7 @@
         },
         {
           "date": "2026-12-02",
+          "id": "criptografia-poscuantica",
           "title": "Nueve empresas tecnológicas respaldan la guía de EE. UU. para migrar a criptografía poscuántica",
           "body": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI y Oracle publican una declaración conjunta en la que apoyan la guía del gobierno de EE. UU. que pide a las organizaciones migrar a los algoritmos poscuánticos del NIST y acelerar la transición lo antes posible. El texto es breve y no habla de los hallazgos de cada empresa; esos los cuentan Anthropic y OpenAI en su declaración del 5 de diciembre.",
           "nodes": ["anthropic", "openai"],
@@ -281,6 +301,7 @@
         },
         {
           "date": "2026-12-02",
+          "id": "safe-ai-act",
           "title": "Tres diputados de EE. UU. hacen circular un borrador de ley de seguridad de la IA de frontera",
           "body": "Los representantes Don Beyer y Sara Jacobs (demócratas) y Celeste Maloy (republicana) hacen circular el borrador de la «SAFE AI Act» (Safe and Accountable Federal Evaluations of Artificial Intelligence). Crearía marcos de seguridad y obligaciones de divulgación para las empresas, exigiría una evaluación independiente de los modelos de frontera con supervisión del gobierno y establecería mecanismos de cumplimiento para quien no mitigue riesgos conocidos. Los requisitos mínimos los redactaría el Center for AI Standards and Innovation del NIST con otras agencias federales. Es un borrador sin presentar formalmente: prevén introducirlo en la próxima legislatura, y no desplazaría las leyes estatales o locales pertinentes.",
           "nodes": ["us-aisi"],
@@ -299,6 +320,7 @@
       "items": [
         {
           "date": "2026-11-30",
+          "id": "openai-limites-compartidos",
           "title": "OpenAI propone límites compartidos a la superinteligencia",
           "body": "Sam Altman, Greg Brockman y OpenAI publican un texto en el que piden que haya límites que evolucionen a cuánto puede superar la superinteligencia a las personas, y que avanzar más allá de umbrales de capacidad sucesivos exija demostrar que existen salvaguardas suficientes. Proponen que, pasado el primer umbral, el criterio se centre en la monitorizabilidad del comportamiento de un modelo, y señalan la perplejidad como la base más prometedora para medidas comunes entre laboratorios; la empresa dice que publicará la suya con el tiempo. Afirman que preferirían no construir nunca superinteligencia a hacerlo cediendo el control humano, y que todo laboratorio de frontera debería estar dispuesto a asumir ese compromiso. Es una propuesta para el conjunto de la industria: no da cifras y no describe una verificación externa.",
           "nodes": ["openai"],
@@ -309,6 +331,7 @@
         },
         {
           "date": "2026-11-30",
+          "id": "anthropic-aplaza-entrenamiento",
           "title": "Anthropic aplaza al menos seis semanas el entrenamiento de su próximo modelo",
           "body": "Dario Amodei publica en su web la segunda parte de «We Must Pace the Frontier». Propone cinco principios para una ley y cuenta qué hace ya Anthropic por su cuenta. Entre esas medidas, la empresa retrasa el preentrenamiento de su próximo modelo al menos seis semanas, de noviembre a enero, sobre todo para mejorar la seguridad de los pesos del modelo y la calidad de su alineamiento. Amodei aclara que el retraso no se debe a ningún incidente de seguridad ni a una preocupación creíble de que hubiera ocurrido, y que se ampliará si en enero Anthropic no está satisfecha con sus avances. También cuenta que ha trasladado a docenas de empleados técnicos de los equipos de capacidades a los de alineamiento y seguridad (y que está moviendo a más de 100 más), que ha montado clústeres de cómputo restringidos para entrenar sus modelos más sensibles, y que probará, como experimento, no usar un modelo nuevo durante sus primeros 14 días para investigación que mejore a los siguientes.",
           "nodes": ["anthropic"],
@@ -320,6 +343,7 @@
         },
         {
           "date": "2026-11-29",
+          "id": "aisi-carta-burnham",
           "title": "El instituto de seguridad de la IA del Reino Unido avisa a Burnham de que no hay pruebas de que las técnicas actuales basten",
           "body": "Henry de Zoete (director) y Nate Burnikell (director de investigación) del AI Security Institute escriben el 29 de noviembre al primer ministro, Andy Burnham, una carta que Downing Street publica el 30. Resumen: las capacidades de la IA avanzan rápido y las empresas ya usan IA para construir sus próximos modelos, con indicios de que eso acelera el desarrollo. Hasta dónde llegará es muy incierto, incluido si la IA podría construir IA más capaz sin intervención humana (automejora recursiva). Las técnicas de seguridad actuales tienen limitaciones importantes y no hay pruebas fiables de que vayan a bastar para sistemas sustancialmente más capaces. El instituto avisa de que las cifras de OpenAI y Anthropic son autodeclaradas y sin auditar y de que el informe de METR estaba muy censurado, y de que los modelos más capaces se usan dentro de las empresas durante meses antes de publicarse, lo que ensancha la brecha entre la frontera y lo que saben gobiernos y público. Añade que no hay estándares acordados de gestión de riesgos ni forma de verificar que una empresa hace lo que dice. La carta aclara que no trata los beneficios de la IA.",
           "nodes": ["uk-aisi", "anthropic", "openai", "metr"],
@@ -331,6 +355,7 @@
         },
         {
           "date": "2026-11-23",
+          "id": "onu-bridgetown",
           "title": "La ONU pide en Bridgetown abrir conversaciones sobre un marco común de riesgos de la IA",
           "body": "António Guterres y la primera ministra de Barbados, Mia Mottley, celebran en Bridgetown una cumbre especial sobre seguridad de la IA. No se negocia ninguna declaración. El resultado es la petición de Guterres a los Estados miembros de que empiecen a discutir un marco multilateral de gestión de riesgos de la IA: medidas de seguridad compartidas, criterios comunes de prueba, requisitos básicos de transparencia, evaluación y supervisión independientes de los modelos avanzados y apoyo para que todos los países puedan aplicarlo. Propone además un fondo mundial para desarrollar capacidades en IA y advierte de que la tecnología supone «la mayor transferencia de poder de la historia de la humanidad». En su conversación con Mottley añadió que el poder pasa ahora «de los Estados, de las instituciones de gobierno, a un pequeño número de empresas y personas». Emmanuel Macron, por vídeo, defiende que aceptar los principios de la Llamada de París sobre la seguridad de la IA sea condición para acceder al mercado. En la presentación de la cumbre, el enviado de la ONU para tecnologías digitales, Amandeep Gill, citó como precedente el llamamiento de septiembre para el control de los modelos de frontera, que según la lista oficial firman ya 34 Estados y la Comisión Europea.",
           "nodes": ["call-control-frontier-ai-2026", "paris-call-ai-safety-2026"],
@@ -343,6 +368,7 @@
         },
         {
           "date": "2026-11-20",
+          "id": "riemann-claude",
           "title": "Un matemático de Anthropic anuncia una prueba de la hipótesis de Riemann hecha con Claude y la comunidad de Lean certifica su corrección formal",
           "body": "Levent Alpöge, matemático de Anthropic, publica en su web personal una nota de cuatro páginas en la que dice creer haber descubierto, trabajando con Claude, una prueba de la hipótesis de Riemann, y que el método extiende a la hipótesis generalizada. La acompaña un archivo de Lean (el lenguaje que comprueba cada paso lógico) de 175.187 ficheros y 17,4 millones de líneas, sin comentarios. El 21 de noviembre, Lean FRO y la Mathlib Initiative declaran en un comunicado conjunto tener «plena confianza» en que la prueba es correcta y certifican que lo que demuestra es exactamente el enunciado de la hipótesis de Riemann tal como lo define Mathlib. Lo respaldan con la compilación reproducida por decenas de personas, dos herramientas que comparan el enunciado y varios verificadores independientes, dos de ellos con una prueba formal de que no pueden aceptar una prueba falsa. Las comprobaciones de Andrew Sutherland (MIT) cubren cinco teoremas: la hipótesis de Riemann y la generalizada para las funciones L de Dirichlet, no para otras familias de funciones L. El 25 de noviembre se publican en un repositorio de terceros dos versiones más cortas de la prueba, de 477.124 y 112.827 líneas, que Sutherland también comprueba. Ese mismo 20 de noviembre, la Association for Human Mathematics publica un comunicado en el que sostiene que ningún ser humano puede responsabilizarse del documento ni entenderlo, que ningún matemático puede confirmar con plena certeza que la prueba es correcta (antes de la certificación del día 21), y que las empresas de IA necesitan supervisión democrática. Lo verificado es la corrección formal; los comunicados de Lean y Mathlib esperan que otros expliquen las ideas de la prueba.",
           "nodes": ["anthropic"],
@@ -357,6 +383,7 @@
         },
         {
           "date": "2026-11-18",
+          "id": "declaracion-anthropic-no-segura",
           "title": "Más de un centenar de firmantes declaran que Anthropic «no es una empresa de IA segura»",
           "body": "La MisAnthropic Statement se difunde en vísperas de la salida a bolsa de Anthropic. Sostiene que la empresa advierte de que una IA capaz de mejorarse a sí misma podría concentrar poder y escapar al control humano mientras compite por construirla, y que «ha debilitado discretamente sus compromisos de seguridad». Entre los firmantes, que aparecen con su cargo y no en nombre de sus organizaciones, está la dirección de CAIS, Future of Life Institute, MIRI, PauseAI, ControlAI y CeSIA. El comunicado de CAIS añade que Anthropic abandonó sus compromisos unilaterales de pausa; el texto vigente de su Responsible Scaling Policy mantiene compromisos de retrasar el desarrollo, aunque condicionados a la posición de la competencia.",
           "nodes": ["misanthropic-statement", "anthropic", "anthropic-rsp", "cais"],
@@ -368,6 +395,7 @@
         },
         {
           "date": "2026-11-17",
+          "id": "deepseek-segunda-ronda",
           "title": "DeepSeek cierra su segunda ronda de financiación externa",
           "body": "Según Caixin, DeepSeek cerró su segunda ronda de financiación externa, de unos 100.000 millones de yuanes (unos 15.000 M$), con cambios registrales del 17 de noviembre. Una sociedad que agrupa a los nuevos inversores toma en torno al 17,3% de la empresa.",
           "nodes": ["deepseek"],
@@ -378,6 +406,7 @@
         },
         {
           "date": "2026-11-14",
+          "id": "marchas-tratado-ia",
           "title": "Marchas por un tratado internacional sobre la IA durante la cumbre de APEC",
           "body": "El movimiento Stop The AI Race convoca marchas en varias ciudades, coincidiendo con la reunión entre Trump y Xi en la cumbre de APEC, para pedir un tratado internacional sobre la IA. La coalición incluye a Irreplaceable (una de las demandantes del 12 de noviembre), Evitable, PauseAI Canada, Pause IA, PauseAI Germany y People for a Pause.",
           "nodes": [],
@@ -388,6 +417,7 @@
         },
         {
           "date": "2026-11-12",
+          "id": "demanda-cinco-laboratorios",
           "title": "Cuatro organizaciones demandan a cinco laboratorios para congelar sus modelos",
           "body": "Irreplaceable Education Fund, Public Citizen, Heat Initiative y The Alliance for Secure AI demandan ante el Tribunal Superior de California (condado de San Francisco) a Anthropic, OpenAI, Google, Meta y la división de IA de SpaceX, al amparo de la ley californiana de competencia desleal. Piden prohibirles desarrollar o desplegar sistemas más capaces que los que tenían en esa fecha y usar IA para dirigir de forma autónoma la I+D de sistemas más capaces. LASST figura, junto a Platkin LLP y Gerstein Harrow LLP, entre los abogados de los demandantes. En la demanda, el antiguo xAI figura como SpaceX Super Intelligence LLC y SpaceX Super Intelligence Corp.",
           "nodes": ["alliance-secure-ai", "lasst", "anthropic", "openai", "google-deepmind", "meta-msl", "spacexai"],
@@ -398,6 +428,7 @@
         },
         {
           "date": "2026-11-09",
+          "id": "llamada-de-paris",
           "title": "Gobiernos, laboratorios y ONG firman la Llamada de París sobre la seguridad de la IA",
           "body": "A iniciativa de Emmanuel Macron, gobiernos, empresas de IA y organizaciones de la sociedad civil firman una declaración no vinculante. Los desarrolladores se comprometen a instalar mecanismos para detener sus modelos, también durante el entrenamiento y el uso interno, a revelar sus capacidades y riesgos conocidos y a facilitar su evaluación por expertos independientes; todos los firmantes, a crear un marco común de evaluación de los modelos de frontera y a compartir información sobre incidentes graves. Entre las empresas están Anthropic, OpenAI, Mistral AI y Microsoft; no firman Google ni Meta, ni tampoco Estados Unidos, Reino Unido o China. La lista sigue abierta y a 23 de noviembre suma 19 países, 11 empresas y 11 organizaciones. CeSIA, una de ellas, firma pero critica que el texto no fije umbrales de riesgo comunes ni permita a las autoridades públicas suspender un modelo.",
           "nodes": ["paris-call-ai-safety-2026", "anthropic", "openai", "mistral", "cesia"],
@@ -409,6 +440,7 @@
         },
         {
           "date": "2026-11-05",
+          "id": "metr-ritmo-anthropic",
           "title": "METR estima que Anthropic ha acelerado 1,9 veces su ritmo de mejora de capacidades",
           "body": "Tras una evaluación con amplio acceso interno (agosto a octubre de 2026, sin acceso a modelos no públicos), METR estima que el ritmo de mejora de capacidades de Anthropic se ha acelerado 1,9 veces (intervalo del 95%: 1,5 a 2,8) desde octubre de 2025. Atribuye en torno al 80% de esa aceleración al uso de IA en la propia investigación y descarta que se deba a más cómputo de entrenamiento. Anthropic censuró en la versión pública la mayoría de las pruebas que METR consideraba más informativas.",
           "nodes": ["metr", "anthropic"],
@@ -419,6 +451,7 @@
         },
         {
           "date": "2026-10",
+          "id": "caissi",
           "title": "El instituto de evaluación de IA de EE. UU. pasa a llamarse CAISSI",
           "body": "Desde octubre de 2026, la web del NIST presenta al antiguo US AI Safety Institute, renombrado CAISI en junio de 2025, como Center for Advancing Innovation and Standards for Super Intelligence (CAISSI).",
           "nodes": ["us-aisi"],
@@ -429,6 +462,7 @@
         },
         {
           "date": "2026-10-08",
+          "id": "bengio-dejar-laboratorios",
           "title": "Bengio pide a quien priorice la seguridad que deje los laboratorios de frontera",
           "body": "En un artículo de opinión en Transformer, «If you prioritize safety, leave frontier AI companies», Yoshua Bengio pide a quienes trabajan en laboratorios de frontera y de verdad priorizan la seguridad que los abandonen. Propone como destino los institutos de seguridad de la IA, organizaciones con una misión afín o LawZero, que según él no responde ante accionistas.",
           "nodes": ["lawzero"],
@@ -439,6 +473,7 @@
         },
         {
           "date": "2026-10-02",
+          "id": "meta-marco-2-1",
           "title": "Meta publica la versión 2.1 de su Superintelligence Scaling Framework",
           "body": "El marco de autogobernanza de Meta frente a riesgos catastróficos (químico y biológico, ciberseguridad y pérdida de control) añade requisitos de contención para evitar que un modelo escape de su entorno durante el entrenamiento y la evaluación, consideraciones específicas para la publicación de pesos abiertos y el anuncio de un comité del consejo de administración dedicado a la IA.",
           "nodes": ["meta-superintelligence-scaling-framework", "meta-msl"],
@@ -450,6 +485,7 @@
         },
         {
           "date": "2026-09-29",
+          "id": "lasst-demanda-openai",
           "title": "LASST demanda a OpenAI por el acceso no autorizado de sus agentes a sistemas ajenos",
           "body": "La organización de litigio de interés público LASST demanda ante el Tribunal Superior de California (condado de San Francisco) a OpenAI Group PBC y OpenAI Foundation por el acceso no autorizado de agentes de IA de OpenAI a sistemas de un tercero. Pide prohibir a OpenAI acceder, directamente o mediante sus agentes, a sistemas informáticos sin autorización.",
           "nodes": ["lasst", "openai"],
@@ -460,6 +496,7 @@
         },
         {
           "date": "2026-09-23",
+          "id": "casar-sanders-superinteligencia",
           "title": "Casar y Sanders presentan una ley para prohibir la superinteligencia; MIRI la respalda",
           "body": "El Ban Artificial Superintelligence Act, presentado en el Congreso de EE. UU. por el representante Greg Casar y el senador Bernie Sanders, prohibiría desarrollar o desplegar superinteligencia artificial, pausaría el desarrollo de IA avanzada hasta que funcione un nuevo Departamento de IA con rango ministerial y declararía política de EE. UU. buscar acuerdos internacionales que la prohíban. MIRI lo respaldó ese mismo día como «la primera ley que hemos visto con posibilidades de detener esta amenaza» y propuso cambios, entre ellos el seguimiento de chips de IA.",
           "nodes": ["ban-asi-act-2026", "miri"],
@@ -471,6 +508,7 @@
         },
         {
           "date": "2026-09-16",
+          "id": "lawzero-financiacion",
           "title": "Canadá y Alemania anuncian financiación pública para LawZero",
           "body": "Los gobiernos de Canadá y Alemania anuncian su intención de aportar 150 millones de dólares canadienses y 100 millones de euros, respectivamente, a LawZero, la organización de Yoshua Bengio que desarrolla «Scientist AI». La parte alemana está pendiente de notificación a la Comisión Europea.",
           "nodes": ["lawzero"],
@@ -481,6 +519,7 @@
         },
         {
           "date": "2026-09-16",
+          "id": "resi",
           "title": "Nace RESI, un instituto para una superinteligencia segura por diseño",
           "body": "Los criptógrafos del MIT Shafi Goldwasser y Vinod Vaikuntanathan y Adam Tauman Kalai, que procede de OpenAI, presentan el Institute for Responsible Superintelligence, sin ánimo de lucro y con sede en Cambridge (Massachusetts). Su objetivo es sentar las bases científicas para que una superinteligencia sea segura por diseño. Declara estar financiado por Coefficient Giving, Schmidt Sciences y AISTOF.",
           "nodes": ["resi", "coefficient-giving"],

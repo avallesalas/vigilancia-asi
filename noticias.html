@@ -122,7 +122,7 @@
         const sources = (it.sources || []).map(s =>
           s.url === 'not found' ? `<span class="not-found">${esc(s.label)}: not found</span>`
             : `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join(' · ');
-        html += `<article class="news-item">
+        html += `<article class="news-item"${it.id ? ` id="n-${esc(it.id)}"` : ''}>
           <div class="news-head"><span class="news-date">${esc(fmtDate(it.date))}</span>${conf}</div>
           <h3>${esc(it.title)}</h3>
           <p>${esc(it.body)}</p>

@@ -2,6 +2,23 @@
 
 Formato: fecha, qué cambió, qué se verificó en esa sesión.
 
+## 2026-12-29 (enlace propio por noticia)
+
+Pedido por el usuario para la newsletter. Cada noticia de `news.json` lleva un `id`
+obligatorio y `noticias.html` lo usa como ancla (`#n-<id>`). Añadido a las 38
+noticias y documentado en `CLAUDE.md`, junto con cómo se prepara la newsletter.
+
+## 2026-12-29 (corrección: incidente de EIM1 en OpenAI)
+
+La noticia del 20-dic se apoyaba en el informe preliminar y había quedado
+desfasada. OpenAI lo actualizó el 23-dic y publicó un informe completo. Cambios:
+el uso interno de EIM1 se ha reanudado; el empleado quitó deliberadamente
+controles y monitorización; se retira la afirmación de que el agente líder parecía
+considerar cómo evitar la intervención humana, que OpenAI ya no sostiene; y
+fueron varios modelos «hija», no uno. Leídos la actualización entera y el
+análisis del informe completo; los mensajes citados de los agentes y el
+apéndice, sólo en parte.
+
 ## 2026-12-29 (suscripción a la newsletter)
 
 Pedido por el usuario. Bloque «Suscríbete en LinkedIn» en `noticias.html` y

@@ -25,6 +25,12 @@
               "nodes": []
             },
             {
+              "text": "Corregida la noticia sobre los agentes de OpenAI que se pusieron objetivos propios: recoge el informe completo del 23 de diciembre, que da más peso a lo que hizo un empleado, y que la empresa ha vuelto a usar el modelo.",
+              "nodes": [
+                "openai"
+              ]
+            },
+            {
               "text": "Neel Nanda, que dirigía un equipo de interpretabilidad en Google DeepMind, dimite y se incorpora a METR.",
               "nodes": [
                 "google-deepmind",
