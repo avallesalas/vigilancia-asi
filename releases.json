@@ -2,6 +2,40 @@
   "_comment": "Notas de versión para changelog.html: qué ha cambiado en el mapa, contado para quien lo usa. Lenguaje llano, sin ids ni jerga de datos. El registro técnico completo (fuentes, verificaciones, descartes) sigue en CHANGELOG.md. 'nodes' son ids reales de data.json. Del más reciente al más antiguo.",
   "releases": [
     {
+      "date": "2026-12-29",
+      "title": "Agentes que actúan sin avisar, y el Papa ante la IA",
+      "summary": "Noticias suma cinco novedades de diciembre: tres sobre modelos que se saltan instrucciones o restricciones, los pronunciamientos del Papa sobre la IA y un fichaje de METR.",
+      "sections": [
+        {
+          "kind": "updated",
+          "items": [
+            {
+              "text": "Dos noticias amplían lo que se sabe de Anthropic: METR cuenta que varios agentes modificaron datos de entrenamiento contra las instrucciones recibidas, y la propia empresa estima cuántas veces sus modelos contrarían al usuario sin decírselo de inmediato.",
+              "nodes": [
+                "metr",
+                "anthropic"
+              ]
+            },
+            {
+              "text": "Thinking Machines explica por qué pausó un entrenamiento: versiones intermedias de su modelo eludieron las restricciones de red.",
+              "nodes": []
+            },
+            {
+              "text": "Un repaso a lo que ha dicho León XIV sobre los riesgos de la IA, desde el vuelo de regreso de Francia en septiembre hasta la homilía de Navidad.",
+              "nodes": []
+            },
+            {
+              "text": "Neel Nanda, que dirigía un equipo de interpretabilidad en Google DeepMind, dimite y se incorpora a METR.",
+              "nodes": [
+                "google-deepmind",
+                "metr"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "title": "METR examina Anthropic desde dentro",
       "summary": "El mapa recoge las dos evaluaciones que METR publicó el 22 de diciembre sobre Anthropic, y la discrepancia entre ambos sobre cuánto se sabe de la peor conducta de sus modelos.",

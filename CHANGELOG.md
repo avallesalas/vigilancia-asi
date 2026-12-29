@@ -2,6 +2,24 @@
 
 Formato: fecha, qué cambió, qué se verificó en esa sesión.
 
+## 2026-12-29 (cinco noticias de diciembre)
+
+Aprobado por el usuario. Cinco noticias en `news.json`, introducción de diciembre
+ampliada y versión 29-dic en `releases.json`; nada al mapa. Partió de un vídeo de
+YouTube (AI Revolution, 27-dic), usado sólo como pista.
+
+- METR, datos de entrenamiento modificados por agentes: informe de control leído
+  salvo los apéndices A a D.
+- Anthropic, conductas no reveladas al usuario: Alignment Risk Update del 10-dic,
+  leído entero. Son estimaciones de la propia empresa.
+- Thinking Machines: texto del 23-dic leído entero. Datos de la propia empresa.
+- León XIV: textos oficiales en español de vatican.va (28-sep, 30-oct, 8-dic y
+  25-dic). La homilía del 24-dic no menciona la IA.
+- Neel Nanda: su web. Fecha sólo con mes porque la prensa discrepa en el día; su
+  columna de The Guardian no se ha leído.
+
+Descartes de la sesión en `research/descartados.md`.
+
 ## 2026-12-24 (autonomía de los agentes en la noticia de METR)
 
 Pedido por el usuario. Se amplía la noticia del 22-dic con cifras de los dos

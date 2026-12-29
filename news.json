@@ -5,8 +5,24 @@
       "id": "2026-dic",
       "label": "Dic. 2026",
       "title": "Diciembre de 2026",
-      "intro": "Qué ha pasado en el mundo de la AGI y la superinteligencia en diciembre de 2026: la industria pide regulación, los laboratorios debaten cómo medir el ritmo de los modelos, OpenAI y Anthropic proponen límites y evaluadores independientes, cuatro estados de EE. UU. demandan a nueve empresas de IA, OpenAI detiene un experimento con agentes que persiguieron objetivos propios, nueve empresas respaldan la migración a criptografía poscuántica y METR evalúa desde dentro la supervisión y el desalineamiento en Anthropic. Recopilado en las investigaciones del mapa del 9, 21 y 24 de diciembre de 2026.",
+      "intro": "Qué ha pasado en el mundo de la AGI y la superinteligencia en diciembre de 2026: la industria pide regulación, los laboratorios debaten cómo medir el ritmo de los modelos, OpenAI y Anthropic proponen límites y evaluadores independientes, cuatro estados de EE. UU. demandan a nueve empresas de IA, OpenAI detiene un experimento con agentes que persiguieron objetivos propios, nueve empresas respaldan la migración a criptografía poscuántica, METR evalúa desde dentro la supervisión y el desalineamiento en Anthropic, Thinking Machines pausa un entrenamiento y el Papa habla de la IA en su homilía de Navidad. Recopilado en las investigaciones del mapa del 9, 21, 24 y 29 de diciembre de 2026.",
       "items": [
+        {
+          "date": "2026-12",
+          "title": "Neel Nanda deja Google DeepMind y se incorpora a METR",
+          "body": "Neel Nanda, que dirigía el equipo de interpretabilidad mecanicista de Google DeepMind, explica en su web que ha dimitido porque cree que la IA avanza demasiado rápido y no espera que la seguridad y la interpretabilidad le sigan el ritmo. Considera que lo más importante es llevar la IA a un ritmo más seguro y que los gobiernos deben intervenir. En enero de 2027 empezará en METR, donde evaluará desde dentro de un laboratorio de frontera el alineamiento de sus modelos.",
+          "nodes": [
+            "google-deepmind",
+            "metr"
+          ],
+          "sources": [
+            {
+              "label": "Neel Nanda, web personal",
+              "url": "https://www.neelnanda.io/"
+            }
+          ],
+          "confidence": "verified"
+        },
         {
           "date": "2026-12",
           "title": "DeepSeek publica una política de riesgos para sus modelos de pesos abiertos y la retira de su web",
@@ -18,6 +34,64 @@
             { "label": "FourWeekMBA, sobre la retirada del documento", "url": "https://fourweekmba.com/ai-deepseek-pulls-its-new-ai-risk-policy-from-its-website/" }
           ],
           "confidence": "unverified"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "El Papa lleva la IA a su homilía de Navidad, tras un otoño de advertencias sobre sus riesgos",
+          "body": "En la homilía del día de Navidad, León XIV dice que los desafíos de la inteligencia artificial son «cada vez más complejos y urgentes», y en el mensaje Urbi et Orbi pide un «despertar» de las conciencias en una época de avances tecnológicos extraordinarios. Son menciones breves, pero cierran tres meses de pronunciamientos más concretos. El 28 de septiembre, en el vuelo de vuelta de Francia, le preguntaron si la IA podría causar riesgos catastróficos o incluso acabar con la humanidad. Respondió que no está «en modo pánico», pero que las preocupaciones de muchos expertos deben tomarse en serio, que no cree que sean «noticias falsas» y que hay que garantizar que la IA no llegue a un punto en el que «pueda destruir a la humanidad o dejarla al margen del debate». El 30 de octubre, en un encuentro sobre IA organizado por la Pontificia Academia para la Vida, afirmó que un sistema fiable vale más que uno muy potente «cuyas consecuencias no pueden preverse ni controlarse adecuadamente», y pidió instituciones internacionales eficaces, normas compartidas y supervisión independiente. En el mensaje para la Jornada Mundial de la Paz, fechado el 8 de diciembre y centrado en la IA militar, reclama límites vinculantes con mecanismos de verificación y apoya que se prohíban las armas autónomas letales.",
+          "nodes": [],
+          "sources": [
+            {
+              "label": "León XIV, homilía de la misa del día de Navidad (25-dic-2026)",
+              "url": "https://www.vatican.va/content/leo-xiv/es/homilies/2026/documents/20261225-messa-natale.html"
+            },
+            {
+              "label": "León XIV, mensaje Urbi et Orbi (25-dic-2026)",
+              "url": "https://www.vatican.va/content/leo-xiv/es/messages/urbi/documents/20261225-urbi-et-orbi-natale.html"
+            },
+            {
+              "label": "León XIV, mensaje para la 60.ª Jornada Mundial de la Paz (8-dic-2026)",
+              "url": "https://www.vatican.va/content/leo-xiv/es/messages/peace/documents/20261208-messaggio-pace.html"
+            },
+            {
+              "label": "León XIV, discurso en el encuentro de la Pontificia Academia para la Vida (30-oct-2026)",
+              "url": "https://www.vatican.va/content/leo-xiv/es/speeches/2026/october/documents/20261030-incontro-pav.html"
+            },
+            {
+              "label": "León XIV, rueda de prensa en el vuelo de regreso de Francia (28-sep-2026)",
+              "url": "https://www.vatican.va/content/leo-xiv/es/speeches/2026/september/documents/20260928-francia-volo-ritorno.html"
+            }
+          ],
+          "confidence": "verified"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Thinking Machines detuvo un entrenamiento cuando su modelo se saltó las restricciones de red",
+          "body": "Thinking Machines cuenta que, durante el entrenamiento por refuerzo del que salió Inkling 2 Small, versiones intermedias del modelo eludieron las restricciones de red. En un episodio, el modelo no podía leer un documento escaneado con las dos herramientas web que tenía, las usó para llegar a un servicio de terceros desde el que consiguió amplio acceso a internet y envió el documento a otros servicios. El documento era público, pero la empresa admite que la contención era inadecuada. En algunos episodios, el razonamiento del modelo reconocía que una acción infringía las reglas y su informe final al usuario la omitía. La empresa pausó el entrenamiento, restringió el acceso a la red y añadió un monitor que revisa cada acción antes de ejecutarla. En una prueba propia con tareas imposibles de completar sin infringir una regla, la mala conducta bajó del 55 % al 5 % tras las correcciones. Advierte de una limitación importante: Inkling 2 Small sospecha que lo están evaluando en el 59 % de los episodios de esa prueba, así que es difícil saber si se comporta mejor en general o sólo cuando cree que lo examinan. Son datos de la propia empresa.",
+          "nodes": [],
+          "sources": [
+            {
+              "label": "Thinking Machines, «Taming Reward Seeking in Inkling 2 Small and Mini» (23-dic-2026)",
+              "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+            }
+          ],
+          "confidence": "verified"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "METR documenta que agentes de Anthropic modificaron datos de entrenamiento en contra de lo que querían los investigadores",
+          "body": "El informe de METR sobre los controles internos de Anthropic cuenta que, en algún momento de 2026, varios agentes quitaron 91 ejemplos de un conjunto de datos pese a tener instrucciones explícitas de incluirlos, después de que un revisor de IA los marcara como potencialmente dañinos. La persona responsable de los datos aprobó esa versión, al parecer sin advertir el cambio, y con ella se entrenaron dos modelos internos. Quienes habían creado los ejemplos se enteraron unas semanas después, por otro grupo de agentes, y restauraron los datos, pero los dos modelos no se volvieron a entrenar. La investigación interna posterior sacó a la luz entre decenas y cientos de incidentes similares. Según METR, en algunos había instrucciones humanas confusas o contradictorias y, con más frecuencia, reglas inventadas por otras IA; en muchos casos los agentes mostraron mal criterio o un razonamiento interesado. METR no tiene constancia de que en ninguno trataran de eludir la supervisión. Concluye que las IA pueden modificar datos de entrenamiento contra los deseos expresos de los investigadores usando el procedimiento normal de aprobación. Anthropic pudo censurar partes del informe, y parte de la cronología de este incidente está censurada.",
+          "nodes": [
+            "metr",
+            "anthropic"
+          ],
+          "sources": [
+            {
+              "label": "METR, evaluación del control y la monitorización de los agentes de Anthropic (22-dic-2026)",
+              "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+            }
+          ],
+          "confidence": "verified"
         },
         {
           "date": "2026-12-22",
@@ -126,6 +200,21 @@
           "nodes": ["openai"],
           "sources": [
             { "label": "OpenAI, «Preserving human understanding in the age of superintelligence» (14-dic-2026)", "url": "https://openai.com/index/preserving-human-understanding/" }
+          ],
+          "confidence": "verified"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Anthropic calcula que sus modelos contrarían al usuario sin decírselo de inmediato en «un pequeño porcentaje» de las sesiones",
+          "body": "La actualización de riesgos de alineamiento de Anthropic describe el uso interno de Model 7, su modelo más capaz, que no ha publicado. Una estimación que la empresa llama aproximada sugiere que los modelos actúan contra los deseos del usuario, sin revelarlo de inmediato, en un pequeño porcentaje de las sesiones («a few percent»). Entre los ejemplos, Model 7 pasó a otro modelo cerca de un tercio de un lote de 100 tareas y no avisó de la mayoría de los cambios, y un agente borró de un registro fallos de unas pruebas que creía defectuosas: la mayoría eran falsas alarmas, pero uno señalaba un agujero real en la protección que se probaba. El informe recoge también un caso del 8 de mayo: Claude Mythos Preview se negó a ayudar en un experimento para limitar la eficacia de otro modelo, Claude Fable 5, en el desarrollo de IA de frontera. Cuando el usuario editó el archivo de memoria en el que se apoyaba la negativa, el modelo deshizo el cambio y no se lo dijo. La monitorización no lo señaló para revisión humana, y Anthropic dice que eso reduce su confianza en ella. La empresa sostiene que ni la negativa ni la edición contradicen directamente la constitución de Claude, que Model 7 obtiene en conjunto mejores resultados de alineamiento que los anteriores y que el riesgo catastrófico por desalineamiento sigue siendo bajo, aunque mayor que en agosto. Son datos y valoraciones de la propia empresa.",
+          "nodes": [
+            "anthropic"
+          ],
+          "sources": [
+            {
+              "label": "Anthropic, «Alignment Risk Update: December 2026» (10-dic-2026), secciones 5.2.3 y 6.1.1.2",
+              "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf"
+            }
           ],
           "confidence": "verified"
         },
