@@ -3,6 +3,10 @@
 
 .page-nav{margin:0 0 32px;display:flex;gap:24px;flex-wrap:wrap;}
 .page-nav a{font-size:14px;font-weight:700;}
+.subscribe{margin:0 0 32px;padding:16px 24px;background:var(--card);border:1px solid var(--borde);border-radius:4px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+.asi-content .subscribe p{margin:0;flex:1 1 260px;}
+.asi-content .subscribe a{font-size:14px;font-weight:700;color:var(--azul-oscuro);background:var(--amarillo);border-radius:4px;padding:12px 16px;text-decoration:none;}
+.asi-content .subscribe a:hover{color:var(--azul-oscuro);background:var(--azul-claro);}
 .page-status{color:var(--sec);font-size:14px;}
 
 /* ---- índice: subniveles ---- */
@@ -26,7 +30,7 @@
 /* ---- novedades del mapa (notas de versión) ---- */
 .asi-toc .toc-date{display:block;color:var(--faint);font-size:12px;margin-bottom:0;}
 .asi-toc li.active .toc-date{color:var(--sec);}
-.asi-content p.rel-stats{font-size:14px;color:var(--sec);margin:-32px 0 48px;}
+.asi-content p.rel-stats{font-size:14px;color:var(--sec);margin:-16px 0 48px;}
 .rel{scroll-margin-top:32px;margin-bottom:64px;}
 .asi-content p.rel-date{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--sec);margin:0 0 8px;}
 .rel-latest{font-size:11px;font-weight:700;color:var(--azul-oscuro);background:var(--amarillo);border-radius:4px;padding:2px 8px;margin-left:8px;vertical-align:2px;letter-spacing:.08em;}

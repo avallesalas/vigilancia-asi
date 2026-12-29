@@ -2,6 +2,12 @@
 
 Formato: fecha, qué cambió, qué se verificó en esa sesión.
 
+## 2026-12-29 (suscripción a la newsletter)
+
+Pedido por el usuario. Bloque «Suscríbete en LinkedIn» en `noticias.html` y
+`changelog.html` (estilos en `assets/pages.css`), con enlace a la newsletter
+«¿Quién Vigila?», comprobado. Sin datos nuevos en el mapa.
+
 ## 2026-12-29 (cinco noticias de diciembre)
 
 Aprobado por el usuario. Cinco noticias en `news.json`, introducción de diciembre
